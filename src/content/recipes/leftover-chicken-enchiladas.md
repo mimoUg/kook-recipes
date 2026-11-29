@@ -15,7 +15,7 @@ totalTime: 40 min
 servings: 4
 difficulty: Easy
 popular: false
-published: false
+published: true
 publishedDate: 2026-11-29
 ingredients:
   - 2 cups shredded cooked chicken
