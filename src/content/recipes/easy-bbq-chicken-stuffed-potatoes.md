@@ -13,7 +13,7 @@ totalTime: 15 min (with pre-baked potatoes)
 servings: 4
 difficulty: Easy
 popular: false
-published: false
+published: true
 publishedDate: 2026-11-30
 ingredients:
   - 4 large baked potatoes
