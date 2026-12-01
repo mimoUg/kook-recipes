@@ -12,7 +12,7 @@ totalTime: 25 min
 servings: 4
 difficulty: Easy
 popular: false
-published: false
+published: true
 publishedDate: 2026-12-01
 ingredients:
   - 1 can (8 oz) crescent roll dough
