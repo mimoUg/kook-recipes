@@ -76,6 +76,7 @@ export default config({
                         },
                         { label: 'Eggplant', value: 'eggplant' },
                         { label: 'Soup', value: 'soup' },
+                        { label: 'Slow Cooker', value: 'slow-cooker' },
                     ],
                     defaultValue: 'leftover-chicken',
                 }),
