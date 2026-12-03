@@ -39,17 +39,20 @@ export async function getAllRecipes(): Promise<Recipe[]> {
         });
 }
 
-export type RecipeSection = 'leftover-chicken' | 'eggplant' | 'soup';
+export type RecipeSection = 'leftover-chicken' | 'eggplant' | 'soup' | 'slow-cooker';
 
 export const RECIPE_SECTIONS: { slug: RecipeSection; label: string }[] = [
     { slug: 'leftover-chicken', label: 'Leftover Chicken' },
     { slug: 'eggplant', label: 'Eggplant' },
     { slug: 'soup', label: 'Soup' },
+    { slug: 'slow-cooker', label: 'Slow Cooker' },
 ];
 
 export function getRecipeSection(recipe: Recipe): RecipeSection {
     const section = recipe.data.section;
-    return section === 'eggplant' || section === 'soup'
+    return section === 'eggplant' ||
+        section === 'soup' ||
+        section === 'slow-cooker'
         ? section
         : 'leftover-chicken';
 }
