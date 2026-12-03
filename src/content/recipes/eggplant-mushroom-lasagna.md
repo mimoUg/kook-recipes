@@ -13,8 +13,8 @@ totalTime: 1 hr 20 min
 servings: 8
 difficulty: Medium
 popular: false
-published: false
-publishedDate: 2026-11-30
+published: true
+publishedDate: 2026-12-03
 ingredients:
   - 2 large eggplants, sliced
   - 400 g mushrooms, sliced
