@@ -13,8 +13,8 @@ totalTime: 30 min
 servings: 4
 difficulty: Easy
 popular: false
-published: false
-publishedDate: 2026-11-30
+published: true
+publishedDate: 2026-12-03
 ingredients:
   - 2 large eggplants, cut into thick batons
   - 3 tablespoons vegetable oil
