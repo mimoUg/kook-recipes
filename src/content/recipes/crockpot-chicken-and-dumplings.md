@@ -8,7 +8,7 @@ section: slow-cooker
 categories:
   - Dinner
   - Slow Cooker
-totalTime: 4 hr 30 min
+totalTime: 6 hr 45 min
 servings: 6
 difficulty: Easy
 popular: false
