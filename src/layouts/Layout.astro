@@ -49,6 +49,13 @@ const showAdsense = !noindex;
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="generator" content={Astro.generator} />
         <meta name="theme-color" content="#0A2213" />
+        <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-CMS63JJ7MN"></script>
+        <script is:inline>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag("js", new Date());
+            gtag("config", "G-CMS63JJ7MN");
+        </script>
         <meta name="google-adsense-account" content={adsenseClient} />
         <meta
             name="p:domain_verify"
