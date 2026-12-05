@@ -2,7 +2,7 @@
 title: Creamy Chicken Tortilla Soup
 description: >-
   This creamy chicken tortilla soup simmers shredded chicken, black beans, corn and tomatoes in a spiced broth finished with cream cheese. Top with crisp tortilla strips and cilantro.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/25-234-ctt-cover.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/25-234-ctt-cover.webp
 coverAlt: Creamy chicken tortilla soup topped with tortilla strips and cilantro
 section: soup
 categories:
@@ -32,15 +32,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oil in a large pot over medium heat and cook the onion and pepper for 5 minutes. Add the garlic, chili powder and cumin and cook for 1 minute, then stir in the tomatoes.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/26-235-ctt-step-1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/26-235-ctt-step-1.webp
   - title: '2'
     description: Add the broth, beans and corn and bring to a boil.
   - title: '3'
     description: Stir in the chicken and cream cheese and simmer for 15 minutes, stirring until the cream cheese melts into the broth.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/27-236-ctt-step-3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/27-236-ctt-step-3.webp
   - title: '4'
     description: Season with salt and ladle into bowls. Top with tortilla strips, cilantro and a squeeze of lime.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/28-237-ctt-step-4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/28-237-ctt-step-4.webp
 faq: []
 ---
 This creamy chicken tortilla soup is cozy, quick and a good home for leftover chicken. A spiced tomato broth gets richer with cream cheese, and crunchy tortilla strips on top finish it.
