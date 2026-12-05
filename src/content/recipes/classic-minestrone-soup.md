@@ -32,15 +32,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the olive oil in a large pot over medium heat. Cook the onion, carrots and celery for 6 to 8 minutes until soft, then stir in the garlic and cook for 1 minute.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/18-203-cms-step-1-f8b0d2e4.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/78-357-cms-step-1-e7f8a9b0.webp
   - title: '2'
     description: Add the zucchini, tomatoes, broth, beans and Italian seasoning and bring to a boil.
   - title: '3'
     description: Reduce the heat, add the pasta and simmer for 10 to 12 minutes until the pasta is tender. Stir in the kale for the last 3 minutes.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/19-204-cms-step-3-a9c1e3f5.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/79-358-cms-step-3-f8a9b0c1.webp
   - title: '4'
     description: Season with salt and pepper and serve topped with Parmesan.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/20-205-cms-step-4-b0d2f4a6.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/80-359-cms-step-4-a9b0c1d2.webp
 faq: []
 ---
 This classic minestrone soup is a big bowl of Italian comfort. Fresh vegetables, creamy white beans and small pasta simmer in a light tomato broth, and a sprinkle of Parmesan finishes it off.
