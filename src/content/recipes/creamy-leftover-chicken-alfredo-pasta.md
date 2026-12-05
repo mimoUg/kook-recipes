@@ -25,15 +25,15 @@ ingredients:
 steps:
   - title: '1'
     description: Cook the fettuccine in salted water until al dente. Save 1/2 cup of the pasta water, then drain.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-163-lca-step-1-b4d6f8a0.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/63-342-cla-step-1-b2c3d4e5.webp
   - title: '2'
     description: Melt the butter in a large skillet over medium heat and cook the garlic for 1 minute.
   - title: '3'
     description: Pour in the cream and simmer for 3 to 4 minutes until slightly thickened. Stir in the Parmesan and nutmeg until smooth.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-164-lca-step-3-c5e7a9b1.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/64-343-cla-step-3-c3d4e5f6.webp
   - title: '4'
     description: Add the chicken and pasta, tossing until coated and heated through. Loosen with pasta water if needed and top with parsley.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-165-lca-step-4-d6f8b0c2.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/65-344-cla-step-4-d4e5f6a7.webp
 faq: []
 ---
 This creamy leftover chicken alfredo pasta turns a few cups of cooked chicken into a restaurant style dinner. The sauce is made in one skillet while the pasta cooks, so it is ready in about 25 minutes.
