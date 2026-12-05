@@ -2,7 +2,7 @@
 title: Creamy Chicken Parmesan Pasta Bake
 description: >-
   This creamy chicken parmesan pasta bake mixes penne, shredded cooked chicken and a cheesy tomato cream sauce, then bakes it under melted mozzarella and crunchy breadcrumbs. A good way to use leftover chicken.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-210-cpb-cover.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-210-cpb-cover.webp
 coverAlt: Creamy chicken parmesan pasta bake with melted mozzarella and breadcrumbs
 categories:
   - Dinner
@@ -29,15 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oven to 375°F and cook the penne for 2 minutes less than the package says. Drain well. In a large bowl, stir the pasta with the chicken, marinara, cream, Italian seasoning, garlic powder, salt, pepper, half the mozzarella and 1/4 cup of the Parmesan.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-211-cpb-step-1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-211-cpb-step-1.webp
   - title: '2'
     description: Spread the mixture in a 9x13-inch baking dish. Mix the panko with the olive oil and the remaining Parmesan.
   - title: '3'
     description: Top the pasta with the remaining mozzarella and the panko mixture. Bake for 20 to 25 minutes until bubbling and golden.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-212-cpb-step-3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-212-cpb-step-3.webp
   - title: '4'
     description: Rest for 5 minutes, then scoop and top with fresh basil.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-213-cpb-step-4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-213-cpb-step-4.webp
 faq: []
 ---
 This creamy chicken parmesan pasta bake has all the flavor of chicken parm without the breading and frying. Leftover chicken goes into a creamy tomato sauce with penne, then everything bakes under a golden, cheesy crust.
