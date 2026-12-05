@@ -33,15 +33,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oil in a large pot over medium heat. Cook the onion, carrots and celery for 6 to 8 minutes until soft, then add the garlic, cumin and thyme and cook for 1 minute.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/34-243-lls-step-1.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/30-310-els-step-1-a8b9c0d1.webp
   - title: '2'
     description: Add the lentils, tomatoes, broth, bay leaf, salt and pepper and bring to a boil.
   - title: '3'
     description: Reduce the heat, cover partly and simmer for 25 to 30 minutes until the lentils are tender. Remove the bay leaf.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/35-244-lls-step-3.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/31-311-els-step-3-b9c0d1e2.webp
   - title: '4'
     description: Stir in the lemon juice, taste for salt and serve topped with parsley and a drizzle of olive oil.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/36-245-lls-step-4.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/32-312-els-step-4-c0d1e2f3.webp
 faq: []
 ---
 This easy lentil soup is a pantry staple that comes together in one pot. Lentils cook right in the broth with carrots, celery and tomatoes, so there is no soaking and very little cleanup.
