@@ -2,7 +2,7 @@
 title: Easy Buffalo Chicken Wraps
 description: >-
   These easy buffalo chicken wraps toss shredded cooked chicken in buffalo sauce and roll it up with crisp lettuce and cool ranch. Ready in 15 minutes with no cooking.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/35-246-ebw-cover.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/35-246-ebw-cover.webp
 coverAlt: Buffalo chicken wraps cut in half with lettuce and ranch
 categories:
   - Dinner
@@ -24,15 +24,15 @@ ingredients:
 steps:
   - title: '1'
     description: In a bowl, toss the chicken with the buffalo sauce and melted butter until coated. Warm in a skillet or the microwave for 1 to 2 minutes if you want it hot.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-247-ebw-step-1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-247-ebw-step-1.webp
   - title: '2'
     description: Warm the tortillas for 10 seconds so they roll without cracking.
   - title: '3'
     description: Layer the lettuce, celery, cheese and buffalo chicken on each tortilla and drizzle with the ranch.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-248-ebw-step-3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-248-ebw-step-3.webp
   - title: '4'
     description: Fold in the sides, roll tightly, cut in half and serve.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-249-ebw-step-4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-249-ebw-step-4.webp
 faq: []
 ---
 These easy buffalo chicken wraps are a fast way to use up leftover chicken. The spicy buffalo sauce, crisp lettuce and cool ranch all come together in a wrap you can make in minutes.
