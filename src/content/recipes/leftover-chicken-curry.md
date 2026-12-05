@@ -7,7 +7,7 @@ description: >-
   curry powder build the flavor, tomatoes and coconut milk make the sauce, and
   peas add color. Serve it over rice or with naan.
 coverImage: >-
-  https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-cover-chicken-curry.png
+  https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-cover-chicken-curry.webp
 coverAlt: >-
   Bowl of creamy chicken curry with peas and cilantro over rice, next to naan
 
@@ -37,7 +37,7 @@ steps:
   - title: Soften the onion
     description: Heat oil in a deep pan over medium heat. Cook onion 5 minutes until soft.
     image: >-
-      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/16-curry-step-1.png
+      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/16-curry-step-1.webp
   - title: Add the aromatics
     description: Add garlic and ginger for 1 minute. Stir in curry powder for 30 seconds.
   - title: Make the sauce
@@ -45,13 +45,13 @@ steps:
       Add tomatoes, coconut milk and broth. Simmer 10 minutes until slightly
       thick.
     image: >-
-      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/17-curry-step-3.png
+      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/17-curry-step-3.webp
   - title: Warm the chicken
     description: >-
       Add chicken and peas. Simmer 5 minutes, until the chicken is steaming hot
       throughout.
     image: >-
-      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/18-curry-step-4.png
+      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/18-curry-step-4.webp
   - title: Season and serve
     description: >-
       Season with salt and lime juice. Top with cilantro. Serve over rice or
