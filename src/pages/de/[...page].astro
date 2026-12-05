@@ -1,0 +1,20 @@
+---
+import HomePage from '../../components/de/HomePage.astro';
+import ImpressumPage from '../../components/de/ImpressumPage.astro';
+import DatenschutzPage from '../../components/de/DatenschutzPage.astro';
+import { DE_ENABLED } from '../../lib/de';
+
+// While the German section is not live, no /de/ page is generated at all.
+export function getStaticPaths() {
+    if (!DE_ENABLED) return [];
+    return [
+        { params: { page: undefined } },
+        { params: { page: 'impressum' } },
+        { params: { page: 'datenschutz' } },
+    ];
+}
+
+const { page } = Astro.params;
+---
+
+{page === 'impressum' ? <ImpressumPage /> : page === 'datenschutz' ? <DatenschutzPage /> : <HomePage />}
