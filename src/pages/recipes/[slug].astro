@@ -16,6 +16,7 @@ import {
     type Recipe,
 } from '../../lib/recipes';
 import { settings } from '../../lib/settings';
+import { getAllRezepte, getRezeptSlug } from '../../lib/de';
 
 interface Props {
     recipe: Recipe;
@@ -36,6 +37,16 @@ const data = recipe.data;
 const allRecipes = await getAllRecipes();
 const similarRecipes = getSimilarRecipes(recipe, allRecipes, 3);
 const publishedDate = getRecipeDate(recipe);
+const enSlugHere = getRecipeSlug(recipe);
+const deMatch = (await getAllRezepte()).find((r) => r.data.enSlug === enSlugHere);
+const siteUrl = Astro.site ?? new URL('https://kookrecipes.com');
+const alternates = deMatch
+    ? [
+          { hreflang: 'en', href: new URL(`/recipes/${enSlugHere}/`, siteUrl).toString() },
+          { hreflang: 'de-DE', href: new URL(`/de/rezepte/${getRezeptSlug(deMatch)}/`, siteUrl).toString() },
+          { hreflang: 'x-default', href: new URL(`/recipes/${enSlugHere}/`, siteUrl).toString() },
+      ]
+    : [];
 const totalSteps = data.steps.length;
 const title = data.title || 'Untitled recipe';
 const coverAltText = (data.coverAlt || title)
@@ -96,6 +107,7 @@ const jsonLd = {
     image={coverImage}
     imageAlt={coverAltText}
     type="article"
+    alternates={alternates}
     publishedTime={publishedDate?.toISOString()}
     section={`${sectionLabel} Recipes`}
 >
