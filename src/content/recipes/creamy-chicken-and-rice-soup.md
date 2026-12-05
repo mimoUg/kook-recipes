@@ -5,7 +5,7 @@ description: >-
   cooked chicken, rice and vegetables in a lightly creamy broth. An easy
   weeknight dinner.
 section: soup
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/5-104-crs-cover-n46c78e9.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/5-104-crs-cover-n46c78e9.webp
 coverAlt: A pot of creamy chicken and rice soup
 categories:
   - Soup
@@ -29,15 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Melt the butter in a large pot over medium heat. Cook the onion, carrots and celery for 5 minutes until soft.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-105-crs-step-1-g79b01d2.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-105-crs-step-1-g79b01d2.webp
   - title: '2'
     description: Add the broth and rice. Bring to a simmer and cook for 15 minutes, stirring now and then.
   - title: '3'
     description: Stir in the chicken and simmer for 5 more minutes, until the rice is tender.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-106-crs-step-3-h80c12e3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-106-crs-step-3-h80c12e3.webp
   - title: '4'
     description: Stir in the milk and parsley, warm through without boiling, season, and serve.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/8-107-crs-step-4-i91d23f4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/8-107-crs-step-4-i91d23f4.webp
 faq: []
 ---
 This creamy chicken and rice soup is thick enough to be dinner on its own. The rice cooks right in the broth, which gives the soup its body, and a splash of milk at the end makes it creamy without any fuss.
