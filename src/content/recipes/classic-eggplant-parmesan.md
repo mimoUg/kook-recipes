@@ -4,7 +4,7 @@ description: >-
   This classic eggplant parmesan is baked, not fried, so it is easier and a
   little lighter. Layers of roasted eggplant, tomato sauce, mozzarella and
   parmesan bake until golden and bubbling. A comforting vegetarian dinner.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/27-18-clean-eggplant-parmesan-a34b56c7.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/27-18-clean-eggplant-parmesan-a34b56c7.webp
 coverAlt: Baked eggplant parmesan with melted cheese in a baking dish
 section: eggplant
 categories:
@@ -27,7 +27,7 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oven to 220C. Slice the eggplant into 1 cm rounds and brush both sides with olive oil.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/39-67-parmesan-step-1-b45c67d8.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/39-67-parmesan-step-1-b45c67d8.webp
   - title: '2'
     description: Roast the slices on a lined tray for 20 to 25 minutes, turning once, until golden and soft.
   - title: '3'
@@ -35,10 +35,10 @@ steps:
       Layer in a baking dish: a spoonful of sauce, eggplant, more sauce,
       mozzarella and parmesan. Repeat until everything is used, finishing with
       cheese.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/40-68-parmesan-step-3-c56d78e9.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/40-68-parmesan-step-3-c56d78e9.webp
   - title: '4'
     description: Bake for 20 to 25 minutes until golden and bubbling. Rest for 10 minutes, then serve with basil if you like.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/41-69-parmesan-step-5-d67e89f0.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/41-69-parmesan-step-5-d67e89f0.webp
 faq: []
 ---
 This classic eggplant parmesan skips the frying and bakes the eggplant instead, which is easier and uses less oil. The layers of roasted eggplant, tomato sauce and melted cheese taste just as comforting as the original.
