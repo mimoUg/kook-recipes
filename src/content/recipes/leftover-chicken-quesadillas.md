@@ -6,7 +6,7 @@ description: >-
   tortillas and toasted in a dry pan until crisp and golden. Serve with salsa,
   sour cream or guacamole.
 coverImage: >-
-  https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-14-clean-quesadillas-v2-i66j77k8.png
+  https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-14-clean-quesadillas-v2-i66j77k8.webp
 coverAlt: Golden leftover chicken quesadilla cut into wedges with melted cheese, salsa on the side
 categories:
   - Dinner
@@ -28,17 +28,17 @@ steps:
   - title: '1'
     description: In a bowl, mix the chicken with the chili powder, cumin, spring onion and half of the cheese.
     image: >-
-      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-55-quesadillas-step-1-v2-p33q44r5.png
+      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-55-quesadillas-step-1-v2-p33q44r5.webp
   - title: '2'
     description: Lay a tortilla flat. Cover one half with a thin layer of cheese, then the chicken mix, then more cheese. Fold it closed.
   - title: '3'
     description: Toast the quesadilla in a dry frying pan over medium heat for 2 to 3 minutes per side, until golden and the cheese has melted.
     image: >-
-      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-56-quesadillas-step-3-v2-q44r55s6.png
+      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-56-quesadillas-step-3-v2-q44r55s6.webp
   - title: '4'
     description: Rest for 1 minute, cut into wedges and serve with salsa, sour cream or guacamole.
     image: >-
-      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-57-quesadillas-step-4-v2-r55s66t7.png
+      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-57-quesadillas-step-4-v2-r55s66t7.webp
 faq: []
 ---
 These leftover chicken quesadillas are a 15-minute lunch or easy dinner. Cooked chicken is mixed with cheese and a little seasoning, folded into tortillas and toasted in a dry pan until crisp and golden. It works with roast, rotisserie or poached chicken.
