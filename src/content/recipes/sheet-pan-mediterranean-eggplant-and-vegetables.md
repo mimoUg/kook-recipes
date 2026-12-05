@@ -30,15 +30,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oven to 425°F. Toss the eggplant, zucchini, peppers, onion and tomatoes with the olive oil, oregano, garlic powder, salt and pepper, then spread them over two large sheet pans so they are not crowded.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-187-mev-step-1-b2d4f6a8.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/75-354-spm-step-1-b4c5d6e7.webp
   - title: '2'
     description: Roast for 30 to 35 minutes, stirring once halfway, until the vegetables are tender with browned edges.
   - title: '3'
     description: Check that the eggplant is soft and the edges are caramelized. Roast a few minutes longer if needed.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-188-mev-step-3-c3e5a7b9.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/76-355-spm-step-3-c5d6e7f8.webp
   - title: '4'
     description: Sprinkle with the feta, parsley and lemon juice and serve warm.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-189-mev-step-4-d4f6b8c0.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/77-356-spm-step-4-d6e7f8a9.webp
 faq: []
 ---
 This sheet-pan Mediterranean eggplant and vegetables dish is about as easy as a weeknight side gets. Everything roasts together on one pan, and the oven turns the eggplant creamy and the peppers and tomatoes sweet.
