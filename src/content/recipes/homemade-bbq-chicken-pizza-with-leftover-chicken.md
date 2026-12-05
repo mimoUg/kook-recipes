@@ -26,13 +26,13 @@ steps:
     description: Heat the oven to 475°F with a pizza stone or baking sheet inside. Toss the chicken with 2 tablespoons of the barbecue sauce. Stretch the dough into a 12-inch round on a floured surface and brush the edge with the oil.
   - title: '2'
     description: Spread the remaining barbecue sauce over the dough, leaving a small border.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/5-251-bpz-step-1.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/36-316-bpz-step-1-a4b5c6d7.webp
   - title: '3'
     description: Top with half the mozzarella, then the chicken and red onion, then the rest of the cheese.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-252-bpz-step-3.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/37-317-bpz-step-3-b5c6d7e8.webp
   - title: '4'
     description: Bake for 12 to 15 minutes until the crust is golden and the cheese is bubbling. Drizzle with more sauce, add the cilantro and slice.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-253-bpz-step-4.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/38-318-bpz-step-4-c6d7e8f9.webp
 faq: []
 ---
 This homemade BBQ chicken pizza is a great way to turn leftover chicken into a new dinner. Sweet barbecue sauce, tender chicken and sharp red onion sit under melted mozzarella on a crisp crust.
