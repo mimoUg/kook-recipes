@@ -5,7 +5,7 @@ description: >-
   dinner in 20 minutes. A quick garlic cream sauce simmers in the pan, the
   chicken warms through in it, and everything is coated and glossy. Serve over
   rice, pasta or mashed potatoes.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/25-16-clean-chicken-skillet-e56f78a9.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/25-16-clean-chicken-skillet-e56f78a9.webp
 coverAlt: Sliced chicken in creamy garlic sauce in a frying pan
 categories:
   - Dinner
@@ -27,15 +27,15 @@ ingredients:
 steps:
   - title: '1'
     description: Slice or shred the cooked chicken into bite-sized pieces.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/33-61-skillet-step-1-f67a89b0.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/33-61-skillet-step-1-f67a89b0.webp
   - title: '2'
     description: Melt the butter in a large frying pan over medium heat. Add the garlic and cook for 1 minute until fragrant.
   - title: '3'
     description: Pour in the broth and cream, add the herbs, and simmer for 4 to 5 minutes until the sauce thickens slightly.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/34-62-skillet-step-3-a78b90c1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/34-62-skillet-step-3-a78b90c1.webp
   - title: '4'
     description: Add the chicken, stir to coat, and warm through for 3 to 4 minutes. Season, sprinkle with parsley and serve.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/35-63-skillet-step-4-b89c01d2.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/35-63-skillet-step-4-b89c01d2.webp
 faq: []
 ---
 This creamy leftover chicken skillet is a one-pan dinner in 20 minutes. The sauce is a simple mix of garlic, broth and cream, and the cooked chicken only needs a few minutes to warm through, so it stays juicy instead of drying out.
