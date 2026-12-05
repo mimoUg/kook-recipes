@@ -2,7 +2,7 @@
 title: Moroccan-Spiced Eggplant Tagine
 description: >-
   This Moroccan-spiced eggplant tagine simmers eggplant with chickpeas, tomatoes and olives in warm spices. A hearty vegetarian stew served with couscous.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/16-262-mte-cover.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/16-262-mte-cover.webp
 coverAlt: Moroccan eggplant tagine with chickpeas, tomatoes and olives
 section: eggplant
 categories:
@@ -33,15 +33,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oil in a large pot over medium-high heat and cook the eggplant for 6 to 8 minutes until browned. Add the onion and cook for 4 minutes, then stir in the garlic and all of the spices for 1 minute.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/17-263-mte-step-1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/17-263-mte-step-1.webp
   - title: '2'
     description: Add the tomatoes, chickpeas, broth and salt and bring to a boil.
   - title: '3'
     description: Reduce the heat, cover and simmer for 25 to 30 minutes until the eggplant is very tender and the sauce is thick.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/18-264-mte-step-3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/18-264-mte-step-3.webp
   - title: '4'
     description: Stir in the olives, top with cilantro and serve over couscous.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/37-265-mte-step-4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/37-265-mte-step-4.webp
 faq: []
 ---
 This Moroccan-spiced eggplant tagine is a warming vegetarian stew. Cumin, cinnamon and ginger flavor the tender eggplant and chickpeas, and olives add a salty bite. No tagine pot is needed, a regular Dutch oven works well.
