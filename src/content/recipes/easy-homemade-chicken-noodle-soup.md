@@ -5,7 +5,7 @@ description: >-
   vegetables in a golden broth. Classic comfort food that comes together in
   one pot.
 section: soup
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-100-cns-cover-m35b67d8.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-100-cns-cover-m35b67d8.webp
 coverAlt: A pot of homemade chicken noodle soup with egg noodles and golden broth
 categories:
   - Soup
@@ -29,15 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oil in a large pot over medium heat. Cook the onion, carrots and celery for 5 to 6 minutes until softened.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-101-cns-step-1-d46e78a9.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-101-cns-step-1-d46e78a9.webp
   - title: '2'
     description: Pour in the broth and add the thyme. Bring to a boil, then reduce to a simmer for 10 minutes.
   - title: '3'
     description: Add the egg noodles and chicken. Simmer for 8 to 10 minutes until the noodles are tender.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-102-cns-step-3-e57f89b0.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-102-cns-step-3-e57f89b0.webp
   - title: '4'
     description: Season with salt and pepper, scatter over parsley if you like, and serve hot.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-103-cns-step-4-f68a90c1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-103-cns-step-4-f68a90c1.webp
 faq: []
 ---
 This easy homemade chicken noodle soup is the one to make when you want real comfort food without a long simmer. Cooked chicken keeps it quick, and the vegetables and noodles make it a full meal in a bowl.
