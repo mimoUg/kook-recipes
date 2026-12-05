@@ -2,7 +2,7 @@
 title: Grilled Eggplant and Halloumi Salad
 description: >-
   This grilled eggplant and halloumi salad pairs smoky grilled eggplant and golden halloumi with arugula, tomatoes and a bright lemon dressing.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/20-266-geh-cover.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/20-266-geh-cover.webp
 coverAlt: Grilled eggplant and halloumi salad with arugula and tomatoes
 section: eggplant
 categories:
@@ -27,15 +27,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat a grill or grill pan to medium-high. Brush the eggplant rounds with 2 tablespoons of the oil and sprinkle with the salt.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/21-267-geh-step-1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/21-267-geh-step-1.webp
   - title: '2'
     description: Grill the eggplant for 3 to 4 minutes per side until tender with grill marks. Grill the halloumi for 2 minutes per side until golden.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/22-268-geh-step-3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/22-268-geh-step-3.webp
   - title: '3'
     description: Whisk the remaining oil with the lemon juice, honey and garlic. Toss the arugula and tomatoes with half the dressing.
   - title: '4'
     description: Top the greens with the eggplant and halloumi, drizzle with the rest of the dressing and sprinkle with the herbs.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/23-269-geh-step-4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/23-269-geh-step-4.webp
 faq: []
 ---
 This grilled eggplant and halloumi salad is a light dinner with big flavor. Halloumi holds its shape on the grill and turns golden and salty, while the eggplant picks up a smoky char. A lemon dressing ties it together.
