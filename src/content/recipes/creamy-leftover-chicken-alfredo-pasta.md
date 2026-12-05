@@ -2,7 +2,7 @@
 title: Creamy Leftover Chicken Alfredo Pasta
 description: >-
   This creamy leftover chicken alfredo pasta tosses fettuccine and shredded cooked chicken in a quick garlic parmesan sauce. A 25 minute dinner that makes good use of leftovers.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-162-lca-cover-a3c5e7f9.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-162-lca-cover-a3c5e7f9.webp
 coverAlt: A plate of fettuccine alfredo with shredded chicken
 categories:
   - Dinner
@@ -25,15 +25,15 @@ ingredients:
 steps:
   - title: '1'
     description: Cook the fettuccine in salted water until al dente. Save 1/2 cup of the pasta water, then drain.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-163-lca-step-1-b4d6f8a0.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-163-lca-step-1-b4d6f8a0.webp
   - title: '2'
     description: Melt the butter in a large skillet over medium heat and cook the garlic for 1 minute.
   - title: '3'
     description: Pour in the cream and simmer for 3 to 4 minutes until slightly thickened. Stir in the Parmesan and nutmeg until smooth.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-164-lca-step-3-c5e7a9b1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-164-lca-step-3-c5e7a9b1.webp
   - title: '4'
     description: Add the chicken and pasta, tossing until coated and heated through. Loosen with pasta water if needed and top with parsley.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-165-lca-step-4-d6f8b0c2.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-165-lca-step-4-d6f8b0c2.webp
 faq: []
 ---
 This creamy leftover chicken alfredo pasta turns a few cups of cooked chicken into a restaurant style dinner. The sauce is made in one skillet while the pasta cooks, so it is ready in about 25 minutes.
