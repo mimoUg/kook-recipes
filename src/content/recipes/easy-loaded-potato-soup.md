@@ -2,7 +2,7 @@
 title: Easy Loaded Potato Soup
 description: >-
   This easy loaded potato soup is thick and creamy, topped with crispy bacon, melted cheddar and green onions. All the flavor of a loaded baked potato in a bowl.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-158-lps-cover-c9e1a3b5.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-158-lps-cover-c9e1a3b5.webp
 coverAlt: A bowl of loaded potato soup topped with bacon, cheddar and green onions
 section: soup
 categories:
@@ -29,15 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Cook the bacon in a large pot until crisp. Remove it to a plate and leave about 2 tablespoons of the fat in the pot.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-159-lps-step-1-d0f2b4c6.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-159-lps-step-1-d0f2b4c6.webp
   - title: '2'
     description: Cook the onion in the fat until soft, add the garlic, then stir in the flour for 1 minute.
   - title: '3'
     description: Whisk in the broth and milk, add the potatoes and simmer for 20 minutes until tender. Mash some of the potatoes with a spoon for a thicker soup.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-160-lps-step-3-e1a3c5d7.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-160-lps-step-3-e1a3c5d7.webp
   - title: '4'
     description: Stir in the sour cream and half the cheese until melted. Serve topped with bacon, the remaining cheese and green onions.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-161-lps-step-4-f2b4d6e8.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-161-lps-step-4-f2b4d6e8.webp
 faq: []
 ---
 This easy loaded potato soup tastes like a loaded baked potato in a bowl. It is thick, creamy and topped with crispy bacon, melted cheddar and fresh green onions.
