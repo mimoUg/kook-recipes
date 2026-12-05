@@ -2,7 +2,7 @@
 title: Low-Carb Eggplant Pizza Bites
 description: >-
   These low-carb eggplant pizza bites use roasted eggplant rounds as the crust, topped with marinara and melted mozzarella. A quick snack or light dinner.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/21-230-epb-cover.webp
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/23-303-epb-cover-e0f1a2b3.webp
 coverAlt: Eggplant pizza bites topped with melted mozzarella and basil
 section: eggplant
 categories:
@@ -27,13 +27,13 @@ steps:
     description: Heat the oven to 425°F. Brush both sides of the eggplant rounds with the oil, season with the salt and pepper and lay them on lined sheet pans. Roast for 10 minutes.
   - title: '2'
     description: Top each round with a spoonful of marinara, a pinch of oregano and a pile of mozzarella.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/22-231-epb-step-1.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/20-300-epb-step-1-b7c8d9e0.webp
   - title: '3'
     description: Return to the oven for 8 to 10 minutes until the cheese is melted and bubbling.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/23-232-epb-step-3.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/21-301-epb-step-3-c8d9e0f1.webp
   - title: '4'
     description: Top with fresh basil and serve right away.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/24-233-epb-step-4.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/22-302-epb-step-4-d9e0f1a2.webp
 faq: []
 ---
 These low-carb eggplant pizza bites swap the dough for tender roasted eggplant rounds. Each one gets marinara and melted mozzarella, so you get pizza flavor with very little work.
