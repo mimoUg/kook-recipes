@@ -2,7 +2,7 @@
 title: Homemade Hamburger Soup
 description: >-
   This homemade hamburger soup cooks ground beef with potatoes, carrots and celery in a savory tomato broth. A simple, filling one-pot dinner for busy nights.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-150-hbs-cover-a1c3e5f7.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-150-hbs-cover-a1c3e5f7.webp
 coverAlt: A bowl of homemade hamburger soup with ground beef, potatoes and carrots
 section: soup
 categories:
@@ -29,15 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Brown the ground beef with the onion in a large pot over medium heat, breaking it up, for 6 to 8 minutes. Drain the excess fat.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-151-hbs-step-1-b2d4f6a8.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-151-hbs-step-1-b2d4f6a8.webp
   - title: '2'
     description: Add the celery, carrots and garlic and cook for 3 minutes.
   - title: '3'
     description: Stir in the potatoes, tomatoes, broth, Worcestershire sauce and thyme. Bring to a boil, then simmer for 20 to 25 minutes until the potatoes are tender.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-152-hbs-step-3-c3e5a7b9.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-152-hbs-step-3-c3e5a7b9.webp
   - title: '4'
     description: Season with salt and pepper and serve hot.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-153-hbs-step-4-d4f6b8c0.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-153-hbs-step-4-d4f6b8c0.webp
 faq: []
 ---
 This homemade hamburger soup is hearty, budget friendly and made in one pot. Ground beef gives it a rich flavor, and the potatoes and vegetables turn it into a full meal in a bowl.
