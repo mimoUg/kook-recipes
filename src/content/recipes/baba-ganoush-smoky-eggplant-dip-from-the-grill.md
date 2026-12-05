@@ -2,7 +2,7 @@
 title: "Baba Ganoush: Smoky Eggplant Dip from the Grill"
 description: >-
   This baba ganoush is a smoky eggplant dip made with grill-charred eggplant, tahini, lemon and garlic. Serve it with warm pita and vegetables.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-194-bgn-cover-c9e1a3b5.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-194-bgn-cover-c9e1a3b5.webp
 coverAlt: Smoky baba ganoush eggplant dip with olive oil and parsley
 section: eggplant
 categories:
@@ -25,15 +25,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat a grill to high. Prick the eggplants a few times with a fork and grill them whole, turning every 5 minutes, for 20 to 25 minutes until the skin is charred and the flesh is very soft.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-195-bgn-step-1-d0f2b4c6.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-195-bgn-step-1-d0f2b4c6.webp
   - title: '2'
     description: Let the eggplants cool in a bowl for 10 minutes, then peel off the skin and drain the flesh in a colander for a few minutes.
   - title: '3'
     description: Mash the flesh with a fork and stir in the tahini, lemon juice, garlic, salt, cumin and olive oil until creamy but still a little chunky.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-196-bgn-step-3-e1a3c5d7.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-196-bgn-step-3-e1a3c5d7.webp
   - title: '4'
     description: Spoon into a bowl, drizzle with olive oil and top with the parsley.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-197-bgn-step-4-f2b4d6e8.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-197-bgn-step-4-f2b4d6e8.webp
 faq: []
 ---
 This baba ganoush gets its flavor from the grill. Charring the eggplant whole gives the creamy flesh a deep smoky taste, and tahini and lemon keep it bright. It is a classic dip that takes very little effort.
