@@ -25,15 +25,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat a grill to high. Prick the eggplants a few times with a fork and grill them whole, turning every 5 minutes, for 20 to 25 minutes until the skin is charred and the flesh is very soft.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-195-bgn-step-1-d0f2b4c6.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/69-348-bgn-step-1-b8c9d0e1.webp
   - title: '2'
     description: Let the eggplants cool in a bowl for 10 minutes, then peel off the skin and drain the flesh in a colander for a few minutes.
   - title: '3'
     description: Mash the flesh with a fork and stir in the tahini, lemon juice, garlic, salt, cumin and olive oil until creamy but still a little chunky.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-196-bgn-step-3-e1a3c5d7.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/70-349-bgn-step-3-c9d0e1f2.webp
   - title: '4'
     description: Spoon into a bowl, drizzle with olive oil and top with the parsley.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-197-bgn-step-4-f2b4d6e8.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/71-350-bgn-step-4-d0e1f2a3.webp
 faq: []
 ---
 This baba ganoush gets its flavor from the grill. Charring the eggplant whole gives the creamy flesh a deep smoky taste, and tahini and lemon keep it bright. It is a classic dip that takes very little effort.
