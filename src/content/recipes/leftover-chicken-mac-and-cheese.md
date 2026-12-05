@@ -2,7 +2,7 @@
 title: Leftover Chicken Mac and Cheese
 description: >-
   This leftover chicken mac and cheese stirs shredded cooked chicken into a creamy cheddar sauce with macaroni, then bakes with a crisp breadcrumb top. Easy comfort food in about 40 minutes.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/5-214-lmc-cover.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/5-214-lmc-cover.webp
 coverAlt: Baked chicken mac and cheese with a golden breadcrumb topping
 categories:
   - Dinner
@@ -29,13 +29,13 @@ steps:
     description: Heat the oven to 375°F and cook the macaroni until just tender. Drain and set aside.
   - title: '2'
     description: Melt the butter in a large pot over medium heat, whisk in the flour for 1 minute, then slowly whisk in the milk. Cook for 4 to 5 minutes until thickened. Stir in the cheese, garlic powder, salt and pepper until smooth.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-215-lmc-step-1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-215-lmc-step-1.webp
   - title: '3'
     description: Fold in the macaroni and chicken and pour into a baking dish. Toss the panko with the melted butter, sprinkle on top and bake for 15 to 20 minutes until bubbling and golden.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-216-lmc-step-3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-216-lmc-step-3.webp
   - title: '4'
     description: Let it stand for 5 minutes, then scoop into bowls and serve.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/8-217-lmc-step-4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/8-217-lmc-step-4.webp
 faq: []
 ---
 This leftover chicken mac and cheese turns last night's chicken into a creamy, cheesy dinner. A simple cheddar sauce coats the macaroni, and a crisp breadcrumb top adds crunch.
