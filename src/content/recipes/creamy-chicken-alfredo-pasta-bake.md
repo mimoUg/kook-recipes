@@ -4,7 +4,7 @@ description: >-
   This creamy chicken alfredo pasta bake tosses pasta and cooked chicken in
   a rich alfredo sauce, then bakes under golden melted cheese. A comforting
   dinner that is great for leftover chicken.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-118-apb-cover-b80e12d3.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-118-apb-cover-b80e12d3.webp
 coverAlt: A creamy chicken alfredo pasta bake with golden cheese in a baking dish
 categories:
   - Dinner
@@ -28,13 +28,13 @@ steps:
     description: Cook the pasta in salted water until just al dente, then drain.
   - title: '2'
     description: Toss the pasta with the chicken, alfredo sauce, milk, garlic powder and half the mozzarella.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-119-apb-step-1-c91f23e4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-119-apb-step-1-c91f23e4.webp
   - title: '3'
     description: Spread the pasta mixture in a baking dish and top with the remaining mozzarella and the parmesan.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-120-apb-step-2-d02a34f5.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-120-apb-step-2-d02a34f5.webp
   - title: '4'
     description: Bake at 375 F (190 C) for 20 to 25 minutes until golden and bubbling. Rest for 5 minutes and serve.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-121-apb-step-3-e13b45a6.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-121-apb-step-3-e13b45a6.webp
 faq: []
 ---
 This creamy chicken alfredo pasta bake is pure comfort food. Tender pasta and cooked chicken are coated in a rich alfredo sauce and baked under a layer of golden melted cheese. It is a simple way to feed everyone on a busy night.
