@@ -2,7 +2,7 @@
 title: Creamy Broccoli Cheddar Soup
 description: >-
   This creamy broccoli cheddar soup blends tender broccoli with sharp cheddar in a smooth, velvety base. A cozy soup that is ready in about 35 minutes.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/5-154-cbc-cover-e5a7c9d1.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/5-154-cbc-cover-e5a7c9d1.webp
 coverAlt: A bowl of creamy broccoli cheddar soup
 section: soup
 categories:
@@ -29,15 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Melt the butter in a large pot and cook the onion until soft. Add the garlic and cook for 1 minute.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-155-cbc-step-1-f6b8d0e2.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-155-cbc-step-1-f6b8d0e2.webp
   - title: '2'
     description: Stir in the flour for 1 minute, then slowly whisk in the broth, milk and half-and-half until smooth.
   - title: '3'
     description: Add the broccoli and carrot and simmer for 15 minutes until the broccoli is tender.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-156-cbc-step-3-a7c9e1f3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-156-cbc-step-3-a7c9e1f3.webp
   - title: '4'
     description: Remove from the heat and stir in the cheddar a handful at a time until melted. Season with salt and pepper and serve.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/8-157-cbc-step-4-b8d0f2a4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/8-157-cbc-step-4-b8d0f2a4.webp
 faq: []
 ---
 This creamy broccoli cheddar soup is rich, smooth and full of cheesy flavor. It comes together in one pot, and a quick blend gives it that velvety texture without any fuss.
