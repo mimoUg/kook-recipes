@@ -1,0 +1,31 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { DE_ENABLED } from '../../lib/de';
+
+export function getStaticPaths() {
+    return DE_ENABLED ? [{ params: {} }] : [];
+}
+---
+
+<Layout title="Impressum" description="Impressum von Kook Recipes (Entwurf)." lang="de" noindex>
+    <section class="py-12 lg:py-20">
+        <div class="container max-w-3xl">
+            <p class="mb-8 rounded-xl border border-[#E8C27A] bg-[#E8C27A]/20 px-4 py-3 text-sm font-semibold text-[#7A5A1E]">
+                ENTWURF, zur Prüfung durch den Betreiber. Kein Rechtstext, bitte vor Veröffentlichung prüfen (lassen) und Platzhalter in [eckigen Klammern] ersetzen.
+            </p>
+            <h1 class="text-3xl font-semibold tracking-[-0.03em] text-appGray-700 lg:text-4xl">Impressum</h1>
+            <div class="prose-legal mt-6 space-y-4 text-sm font-medium leading-relaxed text-appGray-600">
+                <h2 class="text-xl font-semibold text-appGray-700">Angaben gemäß § 5 DDG</h2>
+                <p>[Vollständiger Name oder Firma des Betreibers]<br />[Straße und Hausnummer]<br />[PLZ und Ort]<br />[Land]</p>
+                <h2 class="text-xl font-semibold text-appGray-700">Kontakt</h2>
+                <p>E-Mail: [E-Mail-Adresse]<br />Telefon (optional): [Telefonnummer]</p>
+                <h2 class="text-xl font-semibold text-appGray-700">Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+                <p>[Name und Anschrift]</p>
+                <h2 class="text-xl font-semibold text-appGray-700">Hinweis zu Bildern</h2>
+                <p>Die Fotos auf dieser Website sind KI-Illustrationen der jeweiligen Gerichte.</p>
+                <h2 class="text-xl font-semibold text-appGray-700">Haftung für Links</h2>
+                <p>Diese Seite enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Für diese fremden Inhalte übernehmen wir keine Gewähr. Verantwortlich ist stets der jeweilige Anbieter.</p>
+            </div>
+        </div>
+    </section>
+</Layout>
