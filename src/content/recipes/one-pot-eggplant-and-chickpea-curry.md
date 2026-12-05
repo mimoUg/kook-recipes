@@ -2,7 +2,7 @@
 title: One-Pot Eggplant & Chickpea Curry
 description: >-
   This one-pot eggplant and chickpea curry simmers tender eggplant and hearty chickpeas in a spiced tomato sauce. An easy, filling vegan dinner with just one pan to wash.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-146-ecc-cover-c9d0e1f2.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-146-ecc-cover-c9d0e1f2.webp
 coverAlt: A pot of eggplant and chickpea curry in a tomato sauce
 section: eggplant
 categories:
@@ -29,15 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oil in a large pot and cook the onion until soft. Stir in the garlic, ginger and curry powder for 1 minute.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-147-ecc-step-1-d0e1f2a3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-147-ecc-step-1-d0e1f2a3.webp
   - title: '2'
     description: Add the eggplant and cook for 5 minutes, stirring often.
   - title: '3'
     description: Add the tomatoes, chickpeas and broth and simmer for 20 minutes until the eggplant is tender.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-148-ecc-step-2-e1f2a3b4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-148-ecc-step-2-e1f2a3b4.webp
   - title: '4'
     description: Stir in the coconut milk and salt and warm through. Top with cilantro and serve with rice or naan.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-149-ecc-step-3-f2a3b4c5.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-149-ecc-step-3-f2a3b4c5.webp
 faq: []
 ---
 This one-pot eggplant and chickpea curry is simple, hearty and full of flavor. Eggplant turns soft and creamy in the spiced tomato sauce, and chickpeas make it filling enough to be dinner on its own.
