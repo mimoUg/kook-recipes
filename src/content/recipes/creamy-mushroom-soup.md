@@ -29,15 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Melt the butter in a large pot over medium-high heat. Cook the mushrooms in two batches for 8 to 10 minutes until deeply browned, then add the onion and cook for 4 minutes.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/29-275-cmu-step-1.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/56-335-cmu-step-1-a5b6c7d8.webp
   - title: '2'
     description: Stir in the garlic, thyme and flour and cook for 1 minute, then slowly add the broth, scraping up any browned bits.
   - title: '3'
     description: Simmer for 15 minutes. Blend part of the soup with an immersion blender for a creamy texture with some mushroom pieces left.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/30-276-cmu-step-3.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/57-336-cmu-step-3-b6c7d8e9.webp
   - title: '4'
     description: Stir in the cream, salt, pepper and lemon juice, warm through and serve with extra thyme.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/31-277-cmu-step-4.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/58-337-cmu-step-4-c7d8e9f0.webp
 faq: []
 ---
 This creamy mushroom soup is rich, earthy and easy. Mushrooms get browned well to bring out their flavor, and a splash of cream makes the broth smooth and velvety.
