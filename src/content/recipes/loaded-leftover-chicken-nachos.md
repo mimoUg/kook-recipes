@@ -25,15 +25,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oven to 400°F. Toss the chicken with the taco seasoning and 2 tablespoons of water. Spread half the chips on a large sheet pan and top with half the chicken, beans and cheese.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-255-lnc-step-1.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/39-319-lln-step-1-d7e8f9a0.webp
   - title: '2'
     description: Add the remaining chips, chicken, beans and cheese in a second layer so every chip has toppings.
   - title: '3'
     description: Bake for 8 to 10 minutes until the cheese is melted and bubbling.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-256-lnc-step-3.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/40-320-lln-step-3-e8f9a0b1.webp
   - title: '4'
     description: Top with the jalapeños, pico de gallo, sour cream and cilantro and serve right away.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-257-lnc-step-4.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/41-321-lln-step-4-f9a0b1c2.webp
 faq: []
 ---
 These loaded leftover chicken nachos make a big, shareable dinner from a small amount of chicken. Two layers of chips, chicken, beans and cheese bake until melted, then get fresh toppings.
