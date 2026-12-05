@@ -27,15 +27,15 @@ ingredients:
 steps:
   - title: '1'
     description: Melt the butter in a large, deep pot. Cook the onion and bell pepper for 4 minutes, then add the garlic for 1 minute.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-171-ocs-step-1-d2f4b6c8.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/66-345-ols-step-1-e5f6a7b8.webp
   - title: '2'
     description: Stir in the soup, tomatoes and broth until combined and bring to a boil.
   - title: '3'
     description: Add the spaghetti, pushing it under the liquid. Cover and simmer for 12 to 14 minutes, stirring often, until the pasta is tender.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-172-ocs-step-3-e3a5c7d9.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/67-346-ols-step-3-f6a7b8c9.webp
   - title: '4'
     description: Stir in the chicken and half the cheese until melted. Top with the remaining cheese and let it melt before serving.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-173-ocs-step-4-f4b6d8e0.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/68-347-ols-step-4-a7b8c9d0.webp
 faq: []
 ---
 This one-pot leftover chicken spaghetti is a creamy, cheesy weeknight dinner with almost no cleanup. The pasta cooks right in the sauce, so it soaks up all the flavor.
