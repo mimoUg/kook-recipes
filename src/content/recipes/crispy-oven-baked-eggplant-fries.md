@@ -2,7 +2,7 @@
 title: Crispy Oven-Baked Eggplant Fries
 description: >-
   These crispy oven-baked eggplant fries are coated in seasoned breadcrumbs and Parmesan, then baked until golden. Serve with warm marinara for dipping.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-258-eof-cover.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-258-eof-cover.webp
 coverAlt: Golden crispy baked eggplant fries with marinara dipping sauce
 section: eggplant
 categories:
@@ -29,13 +29,13 @@ steps:
     description: Heat the oven to 425°F and set a rack on a sheet pan. Salt the eggplant sticks and rest for 15 minutes, then pat dry. Mix the panko, Parmesan, garlic powder, oregano and pepper in a shallow dish.
   - title: '2'
     description: Dip the sticks in the egg, then press into the crumb mixture to coat all sides.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/13-259-eof-step-1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/13-259-eof-step-1.webp
   - title: '3'
     description: Arrange on the rack in a single layer, spray with oil and bake for 22 to 25 minutes, turning once, until golden and crisp.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/14-260-eof-step-3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/14-260-eof-step-3.webp
   - title: '4'
     description: Serve hot with warm marinara for dipping.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/15-261-eof-step-4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/15-261-eof-step-4.webp
 faq: []
 ---
 These crispy oven-baked eggplant fries have a crunchy crust and a soft, creamy middle, with no deep frying. A coating of panko and Parmesan crisps up in the oven, and marinara makes the perfect dip.
