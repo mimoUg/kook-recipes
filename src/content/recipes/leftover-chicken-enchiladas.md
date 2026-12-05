@@ -7,7 +7,7 @@ description: >-
   cheese, and baked until bubbling. It is an easy way to use up roast or
   rotisserie chicken.
 coverImage: >-
-  https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-12-clean-enchiladas-v2-g44h55i6.png
+  https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-12-clean-enchiladas-v2-g44h55i6.webp
 coverAlt: Baked leftover chicken enchiladas with melted cheese and red sauce in a baking dish
 categories:
   - Dinner
@@ -31,17 +31,17 @@ steps:
   - title: '2'
     description: In a bowl, mix the chicken with the cumin, onion, 1 cup of the cheese and 1/2 cup of the sauce.
     image: >-
-      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-49-enchiladas-step-2-v2-j77k88l9.png
+      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-49-enchiladas-step-2-v2-j77k88l9.webp
   - title: '3'
     description: Warm the tortillas so they roll without cracking. Spoon the filling along each one and roll up tightly.
   - title: '4'
     description: Place the enchiladas seam-side down in the dish. Pour the remaining sauce over the top and sprinkle with the remaining cheese.
     image: >-
-      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/5-50-enchiladas-step-4-v2-k88l99m0.png
+      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/5-50-enchiladas-step-4-v2-k88l99m0.webp
   - title: '5'
     description: Bake for 20 to 25 minutes, until the sauce is bubbling and the cheese is melted. Rest for 5 minutes.
     image: >-
-      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-51-enchiladas-step-5-v2-l99m00n1.png
+      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-51-enchiladas-step-5-v2-l99m00n1.webp
   - title: '6'
     description: Serve with cilantro, sour cream and jalapeño slices.
 faq: []
