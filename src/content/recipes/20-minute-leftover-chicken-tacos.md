@@ -4,7 +4,7 @@ description: >-
   These leftover chicken tacos are on the table in 20 minutes. Shredded cooked
   chicken is warmed with taco seasoning, then piled into soft tortillas with
   lettuce, tomato and cheese. An easy weeknight dinner or quick lunch.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-15-clean-chicken-tacos-a12b34c5.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-15-clean-chicken-tacos-a12b34c5.webp
 coverAlt: Three leftover chicken tacos with shredded chicken, lettuce, tomato and cheese
 categories:
   - Dinner
@@ -26,15 +26,15 @@ ingredients:
 steps:
   - title: '1'
     description: Add the chicken, taco seasoning and water to a frying pan over medium heat. Stir and warm through for 4 to 5 minutes.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/30-58-tacos-step-1-b23c45d6.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/30-58-tacos-step-1-b23c45d6.webp
   - title: '2'
     description: Warm the tortillas in a dry pan or in the microwave for 20 seconds.
   - title: '3'
     description: Fill each tortilla with the seasoned chicken and a handful of shredded lettuce.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/31-59-tacos-step-2-c34d56e7.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/31-59-tacos-step-2-c34d56e7.webp
   - title: '4'
     description: Top with diced tomato and grated cheese, fold, and serve with sour cream if you like.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/32-60-tacos-step-3-d45e67f8.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/32-60-tacos-step-3-d45e67f8.webp
 faq: []
 ---
 These leftover chicken tacos are on the table in 20 minutes and work with any cooked chicken, from roast to rotisserie. The chicken is warmed with taco seasoning so it tastes freshly cooked, then piled into soft tortillas with the classic toppings.
