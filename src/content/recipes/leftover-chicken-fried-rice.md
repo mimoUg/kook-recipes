@@ -6,7 +6,7 @@ description: >-
   tossed with cooked chicken and soy sauce. It is the classic way to use up
   roast or rotisserie chicken and day-old rice.
 coverImage: >-
-  https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-13-clean-fried-rice-v2-h55i66j7.png
+  https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-13-clean-fried-rice-v2-h55i66j7.webp
 coverAlt: Leftover chicken fried rice with peas, carrots and scrambled egg in a bowl
 categories:
   - Dinner
@@ -30,19 +30,19 @@ steps:
   - title: '1'
     description: Heat the vegetable oil in a large frying pan or wok over high heat. Scramble the eggs, then set them aside.
     image: >-
-      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-52-fried-rice-step-1-v2-m00n11o2.png
+      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-52-fried-rice-step-1-v2-m00n11o2.webp
   - title: '2'
     description: Add the garlic, peas and carrots. Fry for 2 minutes until the vegetables are hot.
   - title: '3'
     description: Add the cold rice, breaking up any clumps. Fry for 3 to 4 minutes, stirring often, until hot and slightly crisp.
     image: >-
-      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/8-53-fried-rice-step-3-v2-n11o22p3.png
+      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/8-53-fried-rice-step-3-v2-n11o22p3.webp
   - title: '4'
     description: Stir in the chicken and soy sauce. Fry for 2 minutes until the chicken is steaming hot throughout.
   - title: '5'
     description: Return the egg to the pan, add the sesame oil and spring onions, toss and serve.
     image: >-
-      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-54-fried-rice-step-5-v2-o22p33q4.png
+      https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-54-fried-rice-step-5-v2-o22p33q4.webp
 faq: []
 ---
 This leftover chicken fried rice is faster than takeout and ready in about 20 minutes. Cold rice is fried with garlic, eggs, peas and carrots, then tossed with cooked chicken and soy sauce. Day-old rice fries best because it is dry and stays separate.
