@@ -4,7 +4,7 @@ description: >-
   This leftover chicken and rice skillet is an easy one-pan dinner. Rice
   simmers in seasoned broth with onion and peppers, then cooked chicken and
   peas are stirred in and everything is finished with melted cheese.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-76-rice-skillet-cover-f12a34b5.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-76-rice-skillet-cover-f12a34b5.webp
 coverAlt: A creamy chicken and rice skillet with golden rice, chicken pieces and peas
 categories:
   - Dinner
@@ -28,15 +28,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oil in a large frying pan over medium heat. Cook the onion and bell pepper for 4 to 5 minutes until soft.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-77-rice-skillet-step-1-g23b45c6.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-77-rice-skillet-step-1-g23b45c6.webp
   - title: '2'
     description: Stir in the rice, broth and paprika. Bring to a simmer, cover and cook on low for 15 minutes.
   - title: '3'
     description: Stir in the cooked chicken and peas. Cover and warm through for 5 minutes, until the rice is tender.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-78-rice-skillet-step-3-h34c56d7.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-78-rice-skillet-step-3-h34c56d7.webp
   - title: '4'
     description: Season with salt and pepper, scatter over the cheese, cover for 1 minute to melt, and serve.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-79-rice-skillet-step-4-i45d67e8.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-79-rice-skillet-step-4-i45d67e8.webp
 faq: []
 ---
 This leftover chicken and rice skillet turns cooked chicken into a proper one-pan dinner. The rice cooks right in the seasoned broth, so it soaks up all the flavor, and the chicken only needs warming through at the end.
