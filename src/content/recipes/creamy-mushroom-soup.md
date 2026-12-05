@@ -2,7 +2,7 @@
 title: Creamy Mushroom Soup
 description: >-
   This creamy mushroom soup cooks browned mushrooms with onion, garlic and thyme, then simmers in broth and cream for a rich, smooth finish.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/28-274-cmu-cover.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/28-274-cmu-cover.webp
 coverAlt: Creamy mushroom soup with sliced mushrooms and thyme
 section: soup
 categories:
@@ -29,15 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Melt the butter in a large pot over medium-high heat. Cook the mushrooms in two batches for 8 to 10 minutes until deeply browned, then add the onion and cook for 4 minutes.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/29-275-cmu-step-1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/29-275-cmu-step-1.webp
   - title: '2'
     description: Stir in the garlic, thyme and flour and cook for 1 minute, then slowly add the broth, scraping up any browned bits.
   - title: '3'
     description: Simmer for 15 minutes. Blend part of the soup with an immersion blender for a creamy texture with some mushroom pieces left.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/30-276-cmu-step-3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/30-276-cmu-step-3.webp
   - title: '4'
     description: Stir in the cream, salt, pepper and lemon juice, warm through and serve with extra thyme.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/31-277-cmu-step-4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/31-277-cmu-step-4.webp
 faq: []
 ---
 This creamy mushroom soup is rich, earthy and easy. Mushrooms get browned well to bring out their flavor, and a splash of cream makes the broth smooth and velvety.
