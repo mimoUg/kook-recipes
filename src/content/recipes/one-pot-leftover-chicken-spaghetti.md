@@ -10,7 +10,7 @@ totalTime: 30 min
 servings: 6
 difficulty: Easy
 popular: false
-published: false
+published: true
 publishedDate: 2026-12-05
 ingredients:
   - 2 tablespoons butter
