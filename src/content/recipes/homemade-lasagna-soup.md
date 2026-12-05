@@ -2,7 +2,7 @@
 title: Homemade Lasagna Soup
 description: >-
   This homemade lasagna soup has ground beef, broken lasagna noodles and a rich tomato broth, topped with ricotta and melted mozzarella. All the flavor of lasagna in one pot.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/29-238-hls-cover.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/29-238-hls-cover.webp
 coverAlt: Lasagna soup topped with ricotta, mozzarella and basil
 section: soup
 categories:
@@ -31,15 +31,15 @@ ingredients:
 steps:
   - title: '1'
     description: Brown the beef and onion in a large pot over medium-high heat for 8 minutes. Drain the fat and stir in the garlic for 1 minute.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/30-239-hls-step-1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/30-239-hls-step-1.webp
   - title: '2'
     description: Add the crushed tomatoes, tomato sauce, broth, Italian seasoning, salt and pepper and bring to a boil.
   - title: '3'
     description: Add the broken noodles and simmer for 10 to 12 minutes, stirring often, until tender.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/31-240-hls-step-3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/31-240-hls-step-3.webp
   - title: '4'
     description: Ladle into bowls and top with a spoonful of ricotta, mozzarella and basil. Broil briefly if you want the cheese melted.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/32-241-hls-step-4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/32-241-hls-step-4.webp
 faq: []
 ---
 This homemade lasagna soup brings all the best parts of lasagna into one pot. Seasoned beef, tomato broth and ruffled noodles are topped with creamy ricotta and melty mozzarella, and it takes far less time than a layered pan.
