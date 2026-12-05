@@ -4,7 +4,7 @@ description: >-
   These cheesy leftover chicken crescent rolls wrap shredded chicken and
   melted cheese in flaky dough and bake until golden. A quick dinner or party
   snack made with cooked chicken.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-84-crescent-cover-n90c12d3.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-84-crescent-cover-n90c12d3.webp
 coverAlt: Golden baked cheesy chicken crescent rolls
 categories:
   - Dinner
@@ -24,15 +24,15 @@ ingredients:
 steps:
   - title: '1'
     description: Mix the chicken, grated cheese, cream cheese, garlic powder, salt and pepper in a bowl.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-85-crescent-step-1-o01d23e4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-85-crescent-step-1-o01d23e4.webp
   - title: '2'
     description: Separate the dough into triangles. Spoon a heap of filling onto the wide end of each triangle.
   - title: '3'
     description: Roll up from the wide end and place point side down on a lined baking tray.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-86-crescent-step-3-p12e34f5.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-86-crescent-step-3-p12e34f5.webp
   - title: '4'
     description: Bake at 375 F (190 C) for 12 to 15 minutes until deep golden. Cool for 5 minutes and serve warm.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-87-crescent-step-4-q23f45a6.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-87-crescent-step-4-q23f45a6.webp
 faq: []
 ---
 These cheesy leftover chicken crescent rolls are the quickest thing you can make with cooked chicken. Store-bought crescent dough does all the work, and the creamy chicken and cheese filling bakes up golden and flaky.
