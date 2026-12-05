@@ -29,13 +29,13 @@ steps:
     description: Heat the oven to 375°F and cook the macaroni until just tender. Drain and set aside.
   - title: '2'
     description: Melt the butter in a large pot over medium heat, whisk in the flour for 1 minute, then slowly whisk in the milk. Cook for 4 to 5 minutes until thickened. Stir in the cheese, garlic powder, salt and pepper until smooth.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-215-lmc-step-1.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-288-lmc-step-1-d4e5f6a7.webp
   - title: '3'
     description: Fold in the macaroni and chicken and pour into a baking dish. Toss the panko with the melted butter, sprinkle on top and bake for 15 to 20 minutes until bubbling and golden.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-216-lmc-step-3.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-289-lmc-step-3-e5f6a7b8.webp
   - title: '4'
     description: Let it stand for 5 minutes, then scoop into bowls and serve.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/8-217-lmc-step-4.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-290-lmc-step-4-f6a7b8c9.webp
 faq: []
 ---
 This leftover chicken mac and cheese turns last night's chicken into a creamy, cheesy dinner. A simple cheddar sauce coats the macaroni, and a crisp breadcrumb top adds crunch.
