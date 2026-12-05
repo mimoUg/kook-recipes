@@ -4,7 +4,7 @@ description: >-
   This eggplant and mushroom lasagna is a hearty vegetarian bake. Roasted
   eggplant and browned mushrooms are layered with lasagna sheets, tomato sauce
   and cheese, then baked until golden. A filling meat-free dinner.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/28-19-clean-eggplant-lasagna-e78f90a1.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/28-19-clean-eggplant-lasagna-e78f90a1.webp
 coverAlt: Baked eggplant and mushroom lasagna in a baking dish
 section: eggplant
 categories:
@@ -29,17 +29,17 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oven to 220C. Brush the eggplant slices with oil and roast for 20 minutes until soft. Fry the mushrooms in a little oil until browned.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/42-70-lasagna-step-1-f89a01b2.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/42-70-lasagna-step-1-f89a01b2.webp
   - title: '2'
     description: Stir the garlic and oregano into the passata and season well.
   - title: '3'
     description: >-
       Layer in a baking dish: sauce, lasagna sheets, eggplant and mushrooms,
       mozzarella. Repeat, finishing with sauce and both cheeses on top.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/43-71-lasagna-step-4-a90b12c3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/43-71-lasagna-step-4-a90b12c3.webp
   - title: '4'
     description: Bake at 200C for 30 to 35 minutes until golden and bubbling. Rest for 10 minutes before slicing.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/44-72-lasagna-step-6-b01c23d4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/44-72-lasagna-step-6-b01c23d4.webp
 faq: []
 ---
 This eggplant and mushroom lasagna is the kind of vegetarian bake that nobody misses the meat in. Roasting the eggplant and browning the mushrooms first builds a deep, savoury flavour that carries the whole dish.
