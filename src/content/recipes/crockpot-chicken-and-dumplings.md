@@ -2,7 +2,7 @@
 title: Crockpot Chicken and Dumplings
 description: >-
   This Crockpot chicken and dumplings cooks chicken and vegetables in a creamy broth, then tops it with fluffy biscuit dumplings. A cozy comfort food dinner with little work.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/5-178-cdp-cover-a1b2c3d4.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/5-178-cdp-cover-a1b2c3d4.webp
 coverAlt: A bowl of chicken and dumplings with vegetables
 section: slow-cooker
 categories:
@@ -29,15 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Add the chicken, carrots, celery, onion and garlic to the slow cooker.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-179-cdp-step-1-b2c3d4e5.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-179-cdp-step-1-b2c3d4e5.webp
   - title: '2'
     description: Whisk together the broth, soup and thyme and pour over the top. Cover and cook on low for 6 hours or on high for 3 hours.
   - title: '3'
     description: Remove the chicken, shred it with two forks and return it to the slow cooker with the peas.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-180-cdp-step-3-c3d4e5f6.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-180-cdp-step-3-c3d4e5f6.webp
   - title: '4'
     description: Drop in the biscuit pieces, cover and cook on high for 30 to 45 minutes until the dumplings are cooked through. Season and serve hot.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/8-181-cdp-step-4-d4e5f607.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/8-181-cdp-step-4-d4e5f607.webp
 faq: []
 ---
 This Crockpot chicken and dumplings is pure comfort. The chicken turns tender in a creamy, savory broth, and refrigerated biscuits steam into soft dumplings in the last half hour.
