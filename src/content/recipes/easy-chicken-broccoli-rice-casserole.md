@@ -4,7 +4,7 @@ description: >-
   This easy chicken broccoli rice casserole bakes cooked chicken, rice and
   broccoli in a creamy sauce under melted cheddar. A simple weeknight dinner
   the whole family likes.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/5-92-broccoli-casserole-cover-b24e56f7.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/5-92-broccoli-casserole-cover-b24e56f7.webp
 coverAlt: A baked chicken broccoli rice casserole with melted cheddar in a baking dish
 categories:
   - Dinner
@@ -26,15 +26,15 @@ ingredients:
 steps:
   - title: '1'
     description: Combine the chicken, rice, broccoli, soup, milk, onion powder and half the cheese in a baking dish.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-93-broccoli-casserole-step-1-u67d89e0.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/6-93-broccoli-casserole-step-1-u67d89e0.webp
   - title: '2'
     description: Season with salt and pepper and level the top.
   - title: '3'
     description: Scatter the remaining cheddar over the casserole.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-94-broccoli-casserole-step-3-v78e90f1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/7-94-broccoli-casserole-step-3-v78e90f1.webp
   - title: '4'
     description: Bake at 375 F (190 C) for 20 to 25 minutes until the cheese is melted and golden. Serve hot.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/8-95-broccoli-casserole-step-4-w89f01a2.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/8-95-broccoli-casserole-step-4-w89f01a2.webp
 faq: []
 ---
 This easy chicken broccoli rice casserole is a full dinner in one dish: protein, rice and vegetables baked together in a creamy sauce. Using cooked chicken and leftover rice keeps prep to about 10 minutes.
