@@ -2,7 +2,7 @@
 title: Cabbage Roll Soup
 description: >-
   This cabbage roll soup has all the flavor of stuffed cabbage rolls in an easy one-pot soup, with ground beef, cabbage, rice and tomatoes.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/24-270-crs-cover.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/24-270-crs-cover.webp
 coverAlt: Cabbage roll soup with ground beef, rice and tomatoes
 section: soup
 categories:
@@ -32,15 +32,15 @@ ingredients:
 steps:
   - title: '1'
     description: Brown the beef and onion in a large pot over medium-high heat for 8 minutes. Drain the fat, then add the garlic and cabbage and cook for 5 minutes until the cabbage starts to soften.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/25-271-crs-step-1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/25-271-crs-step-1.webp
   - title: '2'
     description: Add the tomatoes, tomato sauce, broth, Worcestershire, paprika, thyme, salt and pepper and bring to a boil.
   - title: '3'
     description: Stir in the rice, reduce the heat and simmer for 20 to 25 minutes until the rice and cabbage are tender.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/26-272-crs-step-3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/26-272-crs-step-3.webp
   - title: '4'
     description: Taste for salt and serve topped with parsley.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/27-273-crs-step-4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/27-273-crs-step-4.webp
 faq: []
 ---
 This cabbage roll soup gives you the comfort of stuffed cabbage without the rolling. Beef, cabbage and rice simmer in a savory tomato broth, and it all cooks in one pot.
