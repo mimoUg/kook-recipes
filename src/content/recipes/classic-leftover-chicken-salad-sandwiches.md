@@ -27,15 +27,15 @@ ingredients:
 steps:
   - title: '1'
     description: In a large bowl, stir the mayonnaise, mustard, lemon juice, salt and pepper together. Add the chicken, celery, red onion and parsley.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-219-lcs-step-1.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-291-lcs-step-1-a7b8c9d0.webp
   - title: '2'
     description: Mix until everything is coated. Taste and add more salt, pepper or lemon juice if needed.
   - title: '3'
     description: Chill the salad for 30 minutes if you have time, which lets the flavors blend.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-220-lcs-step-3.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-292-lcs-step-3-b8c9d0e1.webp
   - title: '4'
     description: Layer lettuce and a generous scoop of chicken salad onto toasted bread, top with another slice and cut in half.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-221-lcs-step-4.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-293-lcs-step-4-c9d0e1f2.webp
 faq: []
 ---
 These classic leftover chicken salad sandwiches are the easiest lunch you can make from last night's chicken. There is no cooking, just a quick mix of chicken, crunchy celery and a creamy dressing piled onto toast.
