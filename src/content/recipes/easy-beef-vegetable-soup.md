@@ -5,7 +5,7 @@ description: >-
   and green beans in a rich tomato broth. A hearty one-pot dinner the whole
   family likes.
 section: soup
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-108-bvs-cover-o57d89f0.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-108-bvs-cover-o57d89f0.webp
 coverAlt: A pot of beef vegetable soup with potatoes, carrots and green beans
 categories:
   - Soup
@@ -28,15 +28,15 @@ ingredients:
 steps:
   - title: '1'
     description: Brown the ground beef with the onion in a large pot over medium heat, breaking it up, for 6 to 8 minutes. Drain any excess fat.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-109-bvs-step-1-j02e34a5.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-109-bvs-step-1-j02e34a5.webp
   - title: '2'
     description: Add the broth, tomatoes, potatoes, carrots and Italian seasoning. Bring to a boil, then simmer for 15 minutes.
   - title: '3'
     description: Add the green beans and simmer for 10 more minutes, until the potatoes are tender.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-112-bvs-step-3-p68b90d1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-112-bvs-step-3-p68b90d1.webp
   - title: '4'
     description: Season with salt and pepper and serve hot.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-113-bvs-step-4-q79c01e2.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-113-bvs-step-4-q79c01e2.webp
 faq: []
 ---
 This easy beef vegetable soup is hearty, simple and all made in one pot. Ground beef keeps it quick, and the mix of potatoes, carrots and green beans makes it a full dinner in a bowl.
