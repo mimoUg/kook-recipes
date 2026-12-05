@@ -29,15 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oven to 400°F. Brush the eggplant slices with the oil, sprinkle with half the salt and roast on sheet pans for 15 to 18 minutes until soft and lightly browned. Mix the ricotta, spinach, egg, Parmesan, garlic, remaining salt and pepper.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/18-227-erl-step-1.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/16-297-erl-step-1-e4f5a6b7.webp
   - title: '2'
     description: Spread 1 cup of the marinara on the bottom of a baking dish. Spread a spoonful of the ricotta filling on each slice and roll it up from the narrow end.
   - title: '3'
     description: Set the rolls seam side down in the dish, cover with the rest of the marinara and the mozzarella. Bake at 375°F for 20 to 25 minutes until bubbling.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/19-228-erl-step-3.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/17-298-erl-step-3-f5a6b7c8.webp
   - title: '4'
     description: Rest for 5 minutes and top with fresh basil.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/20-229-erl-step-4.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/18-299-erl-step-4-a6b7c8d9.webp
 faq: []
 ---
 Eggplant rollatini is a lighter take on eggplant parmesan. Instead of breading and frying, the eggplant slices are roasted, filled with creamy ricotta and spinach, rolled up and baked in marinara with melted mozzarella.
