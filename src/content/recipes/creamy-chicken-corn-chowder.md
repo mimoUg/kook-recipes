@@ -2,7 +2,7 @@
 title: Creamy Chicken Corn Chowder
 description: >-
   This creamy chicken corn chowder combines cooked chicken, sweet corn and tender potatoes in a rich, silky broth. A cozy, filling soup that is perfect for leftover chicken.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-126-ccc-cover-a11b22c3.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-126-ccc-cover-a11b22c3.webp
 coverAlt: A bowl of creamy chicken corn chowder with corn and potatoes
 categories:
   - Dinner
@@ -29,15 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Cook the bacon in a large pot until crisp, then cook the onion, celery and garlic in the drippings until soft.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-127-ccc-step-1-b22c33d4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-127-ccc-step-1-b22c33d4.webp
   - title: '2'
     description: Stir in the flour for 1 minute, then slowly whisk in the chicken broth until smooth.
   - title: '3'
     description: Add the potatoes, corn and thyme and simmer for 15 minutes until the potatoes are tender.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-128-ccc-step-2-c33d44e5.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/3-128-ccc-step-2-c33d44e5.webp
   - title: '4'
     description: Stir in the chicken and half-and-half, season with salt and pepper, and warm through. Serve topped with the bacon.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-129-ccc-step-3-d44e55f6.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/4-129-ccc-step-3-d44e55f6.webp
 faq: []
 ---
 This creamy chicken corn chowder is a bowl of pure comfort. Sweet corn, tender potatoes and cooked chicken simmer in a rich, lightly thickened broth. Because the chicken is already cooked, it comes together in about 40 minutes.
