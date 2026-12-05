@@ -11,7 +11,7 @@ totalTime: 40 min
 servings: 4
 difficulty: Easy
 popular: false
-published: false
+published: true
 publishedDate: 2026-12-05
 ingredients:
   - 1 large eggplant, cut into 3/4-inch cubes
