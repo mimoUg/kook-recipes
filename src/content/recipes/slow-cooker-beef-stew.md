@@ -2,7 +2,7 @@
 title: Slow Cooker Beef Stew
 description: >-
   This slow cooker beef stew cooks tender beef chunks with potatoes and carrots in a thick, savory gravy. A hearty make-ahead dinner for cold nights.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-182-bsw-cover-e5f60718.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-182-bsw-cover-e5f60718.webp
 coverAlt: A bowl of beef stew with beef chunks, potatoes and carrots
 section: slow-cooker
 categories:
@@ -32,15 +32,15 @@ ingredients:
 steps:
   - title: '1'
     description: Toss the beef with the flour, salt and pepper. Brown it in the olive oil in a skillet in two batches, then move it to the slow cooker.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-183-bsw-step-1-f6071829.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-183-bsw-step-1-f6071829.webp
   - title: '2'
     description: Add the onion, garlic, potatoes and carrots to the slow cooker.
   - title: '3'
     description: Whisk the broth, tomato paste, Worcestershire sauce and thyme together, pour it over the top and stir. Cover and cook on low for 8 hours or on high for 4 to 5 hours.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-184-bsw-step-3-0718293a.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-184-bsw-step-3-0718293a.webp
   - title: '4'
     description: Stir in the peas, cover for 10 minutes to warm through, then adjust the seasoning and serve.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-185-bsw-step-4-18293a4b.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-185-bsw-step-4-18293a4b.webp
 faq: []
 ---
 This slow cooker beef stew is hearty and simple. The beef cooks until it nearly melts, the potatoes and carrots soak up the broth, and the flour on the beef thickens the gravy as it goes.
