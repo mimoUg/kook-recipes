@@ -138,14 +138,6 @@ const jsonLd = {
                     </div>
                 )
             }
-            {
-                coverImage && (
-                    <p class="mt-2 text-center text-xs text-appGray-400">
-                        Photos on this page are AI-generated illustrations of
-                        the dish.
-                    </p>
-                )
-            }
 
             <div class="mx-auto mt-8 max-w-4xl lg:mt-12">
                 <div class="flex flex-wrap items-center gap-2">
@@ -483,6 +475,13 @@ const jsonLd = {
         )
     }
 
+    {
+        coverImage && (
+            <p class="container py-6 text-center text-xs text-appGray-400">
+                Photos on this page are AI-generated illustrations of the dish.
+            </p>
+        )
+    }
     <script
         type="application/ld+json"
         set:html={JSON.stringify(jsonLd)}
