@@ -2,7 +2,7 @@
 title: Italian Wedding Soup
 description: >-
   This Italian wedding soup has tender mini meatballs, fresh spinach and tiny pasta in a clear, flavorful chicken broth, finished with Parmesan.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/32-278-iws-cover.webp
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/62-341-iws-cover-a1b2c3d4.webp
 coverAlt: Italian wedding soup with meatballs, spinach and small pasta
 section: soup
 categories:
@@ -32,15 +32,15 @@ ingredients:
 steps:
   - title: '1'
     description: Mix the beef, panko, Parmesan, egg, garlic, Italian seasoning and 1/2 teaspoon of the salt. Roll into small 3/4-inch meatballs. Brown them in 1 tablespoon of the oil in a large pot for 5 minutes, then move to a plate.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/39-279-iws-step-1.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/59-338-iws-step-1-d8e9f0a1.webp
   - title: '2'
     description: Add the remaining oil to the pot and cook the onion, carrots and celery for 6 minutes. Add the broth and bring to a boil.
   - title: '3'
     description: Add the pasta and meatballs and simmer for 8 to 10 minutes until the pasta is tender and the meatballs are cooked through. Stir in the spinach for the last 2 minutes.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/33-280-iws-step-3.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/60-339-iws-step-3-e9f0a1b2.webp
   - title: '4'
     description: Season with the remaining salt and serve topped with Parmesan.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/34-281-iws-step-4.webp
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/61-340-iws-step-4-f0a1b2c3.webp
 faq: []
 ---
 Italian wedding soup is a classic for good reason. Little meatballs, bright greens and tiny pasta float in a light broth, and each spoonful has a bit of everything. The name comes from how well the ingredients marry together, not from a wedding.
