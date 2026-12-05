@@ -4,7 +4,7 @@ description: >-
   This cheesy chicken enchilada casserole layers corn tortillas, saucy
   shredded chicken and plenty of cheese, then bakes until bubbly. An easy
   way to turn leftover chicken into a family dinner.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-114-cec-cover-d46a78f9.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-114-cec-cover-d46a78f9.webp
 coverAlt: A cheesy chicken enchilada casserole with melted cheese in a baking dish
 categories:
   - Dinner
@@ -26,15 +26,15 @@ ingredients:
 steps:
   - title: '1'
     description: Mix the shredded chicken with 1 cup of the enchilada sauce, the soup, sour cream, cumin and 1 cup of the cheese.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-115-cec-step-1-e57b89a0.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-115-cec-step-1-e57b89a0.webp
   - title: '2'
     description: Spread a little enchilada sauce in a baking dish, then layer tortillas, chicken mixture and cheese, repeating the layers.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-116-cec-step-2-f68c90b1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/1-116-cec-step-2-f68c90b1.webp
   - title: '3'
     description: Pour the remaining enchilada sauce over the top and finish with the rest of the cheese.
   - title: '4'
     description: Bake at 350 F (175 C) for 25 to 30 minutes until the cheese is melted and bubbly. Rest for 5 to 10 minutes, then cut and serve.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-117-cec-step-3-a79d01c2.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/2-117-cec-step-3-a79d01c2.webp
 faq: []
 ---
 This cheesy chicken enchilada casserole has all the flavor of enchiladas without the rolling. Corn tortillas are layered with a creamy shredded chicken filling, red enchilada sauce and lots of cheese, and the whole thing bakes into an easy sliceable dinner.
