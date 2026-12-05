@@ -2,7 +2,7 @@
 title: White Chicken Chili with Leftover Chicken
 description: >-
   This white chicken chili with leftover chicken is creamy, mildly spicy and ready in about 30 minutes. Cooked chicken, white beans and green chiles simmer together into a hearty one-pot dinner.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-134-wcc-cover-c99d00e1.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-134-wcc-cover-c99d00e1.webp
 coverAlt: A bowl of white chicken chili with white beans and shredded chicken
 categories:
   - Dinner
@@ -29,15 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oil in a large pot and cook the onion until soft, about 5 minutes. Add the garlic, green chiles, cumin and oregano and cook for 1 minute.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-135-wcc-step-1-d00e11f2.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-135-wcc-step-1-d00e11f2.webp
   - title: '2'
     description: Pour in the chicken broth and add the white beans. Mash about a third of the beans against the side of the pot to thicken the chili.
   - title: '3'
     description: Simmer for 15 minutes, then stir in the shredded chicken and cook for 5 more minutes.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-136-wcc-step-2-e11f22a3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-136-wcc-step-2-e11f22a3.webp
   - title: '4'
     description: Stir in the cheese and sour cream until melted and creamy, and season with salt and pepper. Ladle into bowls and serve.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-137-wcc-step-3-f22a33b4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/12-137-wcc-step-3-f22a33b4.webp
 faq: []
 ---
 This white chicken chili is a cozy, creamy dinner made with leftover chicken. White beans and green chiles build the flavor, and a little cheese and sour cream make it rich. It is easy to make and easy to double for a crowd.
