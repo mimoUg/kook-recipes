@@ -2,7 +2,7 @@
 title: Loaded Leftover Chicken Nachos
 description: >-
   These loaded leftover chicken nachos pile tortilla chips with shredded chicken, melted cheese, black beans and jalapeños, then finish with pico de gallo and sour cream.
-coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/8-254-lnc-cover.png
+coverImage: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/8-254-lnc-cover.webp
 coverAlt: Loaded chicken nachos with melted cheese, jalapeños and pico de gallo
 categories:
   - Dinner
@@ -25,15 +25,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oven to 400°F. Toss the chicken with the taco seasoning and 2 tablespoons of water. Spread half the chips on a large sheet pan and top with half the chicken, beans and cheese.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-255-lnc-step-1.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/9-255-lnc-step-1.webp
   - title: '2'
     description: Add the remaining chips, chicken, beans and cheese in a second layer so every chip has toppings.
   - title: '3'
     description: Bake for 8 to 10 minutes until the cheese is melted and bubbling.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-256-lnc-step-3.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/10-256-lnc-step-3.webp
   - title: '4'
     description: Top with the jalapeños, pico de gallo, sour cream and cilantro and serve right away.
-    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-257-lnc-step-4.png
+    image: https://res.cloudinary.com/xuvhoikp/image/upload/q_auto,w_1600/11-257-lnc-step-4.webp
 faq: []
 ---
 These loaded leftover chicken nachos make a big, shareable dinner from a small amount of chicken. Two layers of chips, chicken, beans and cheese bake until melted, then get fresh toppings.
