@@ -11,7 +11,7 @@ totalTime: 1 hr
 servings: 6
 difficulty: Medium
 popular: false
-published: false
+published: true
 publishedDate: 2026-12-06
 ingredients:
   - 2 large eggplants, sliced lengthwise 1/4 inch thick
