@@ -11,7 +11,7 @@ totalTime: 1 hr 15 min
 servings: 4
 difficulty: Medium
 popular: false
-published: false
+published: true
 publishedDate: 2026-12-06
 ingredients:
   - 4 small eggplants
