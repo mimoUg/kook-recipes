@@ -10,7 +10,7 @@ totalTime: 25 min
 servings: 6
 difficulty: Easy
 popular: false
-published: false
+published: true
 publishedDate: 2026-12-07
 ingredients:
   - 10 oz tortilla chips
