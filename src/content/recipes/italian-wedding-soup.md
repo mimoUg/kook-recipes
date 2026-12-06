@@ -12,7 +12,7 @@ totalTime: 55 min
 servings: 6
 difficulty: Medium
 popular: false
-published: false
+published: true
 publishedDate: 2026-12-07
 ingredients:
   - 1 lb ground beef or a mix of beef and pork
