@@ -11,7 +11,7 @@ totalTime: 35 min
 servings: 4
 difficulty: Easy
 popular: false
-published: false
+published: true
 publishedDate: 2026-12-06
 ingredients:
   - 2 medium eggplants, cut into 1/2-inch rounds
