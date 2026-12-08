@@ -28,7 +28,7 @@ steps:
   - title: '1'
     description: Cut the eggplant into 1/2-inch thick sticks, toss with the salt and let sit for 15 minutes. Pat very dry with paper towels.
   - title: '2'
-    description: Heat the oven to 425°F and line a baking sheet with parchment. Set up three bowls: flour, beaten eggs, and panko mixed with parmesan, garlic powder and Italian seasoning.
+    description: Heat the oven to 425°F and line a baking sheet with parchment. Set up three bowls with flour in the first, beaten eggs in the second, and panko mixed with parmesan, garlic powder and Italian seasoning in the third.
   - title: '3'
     description: Coat each stick in flour, then egg, then the panko mixture, pressing so the crumbs stick. Arrange on the baking sheet with space between them.
   - title: '4'
