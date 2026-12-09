@@ -29,12 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Combine the split peas, ham bone, onion, carrots, celery, garlic, water, bay leaf and thyme in a large pot.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816186/61-step-split-pea-soup-with-ham-1_sbltwi.webp
   - title: '2'
     description: Bring to a boil, then lower the heat and simmer partially covered for 75 to 90 minutes, stirring every 20 minutes, until the peas have broken down and the soup is thick.
   - title: '3'
     description: Remove the ham bone, pull off any meat and add it back to the pot. Discard the bone and bay leaf.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816194/62-step-split-pea-soup-with-ham-2_gv0dly.webp
   - title: '4'
     description: Stir in the diced ham and simmer 5 minutes more. Season with salt and plenty of black pepper, then serve hot.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816203/63-step-split-pea-soup-with-ham-3_rbkzfa.webp
 faq: []
 ---
 Split pea soup with ham is old-fashioned comfort in a bowl. The peas melt into a naturally creamy soup as they simmer, no blender needed, and the ham bone seasons every spoonful.
