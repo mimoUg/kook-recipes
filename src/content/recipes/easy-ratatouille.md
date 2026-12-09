@@ -2,7 +2,7 @@
 title: Easy Ratatouille
 description: >-
   This easy ratatouille is a colorful French vegetable stew of eggplant, zucchini, tomatoes and peppers, slowly simmered with garlic and herbs. Serve it warm, cold or at room temperature.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796723304/4-4-ratatouille-cover_wfhhwb.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817115/10-cover2-easy-ratatouille_zu6uq8.webp
 coverAlt: Ratatouille with sliced eggplant, zucchini and tomatoes arranged in a spiral in a rustic pan
 section: eggplant
 categories:
