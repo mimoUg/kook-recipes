@@ -29,12 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat 3 tablespoons of the oil in a large skillet over medium-high heat. Cook the eggplant in two batches for 6 to 8 minutes until browned and soft, then set aside.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815924/31-step-eggplant-caponata-1_xltqy8.webp
   - title: '2'
     description: Add the remaining oil, onion and celery to the pan and cook for 5 minutes. Stir in the garlic for 30 seconds.
   - title: '3'
     description: Add the tomatoes, olives, capers, vinegar, sugar, salt and the eggplant. Simmer on medium-low for 15 minutes, stirring now and then, until thick and glossy.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815932/32-step-eggplant-caponata-2_jvf1eo.webp
   - title: '4'
     description: Cool to room temperature, top with fresh herbs and serve on toasted bread.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815941/33-step-eggplant-caponata-3_rp3nub.webp
 faq: []
 ---
 Eggplant caponata is a classic Sicilian dish that balances sweet, salty and sour in every bite. This easy version uses one skillet and pantry ingredients, and it tastes even better the next day.
