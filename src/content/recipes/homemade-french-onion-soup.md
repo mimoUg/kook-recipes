@@ -2,7 +2,7 @@
 title: Homemade French Onion Soup
 description: >-
   This homemade French onion soup has deeply caramelized onions in a rich beef broth, topped with toasted baguette and bubbly melted Gruyere. Restaurant quality from your own kitchen.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796723349/7-7-french-onion-cover_sopwfa.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817154/14-cover2-homemade-french-onion-soup_use70m.webp
 coverAlt: French onion soup in a crock with melted Gruyere cheese over toasted baguette
 section: soup
 categories:
