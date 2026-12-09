@@ -2,7 +2,7 @@
 title: Leftover Chicken and Stuffing Casserole
 description: >-
   This leftover chicken and stuffing casserole layers tender chicken in a creamy sauce under a golden, buttery stuffing top. An easy comfort food dinner the whole family loves.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796723288/2-2-stuffing-casserole-cover_j3qlxh.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817162/15-cover2-leftover-chicken-and-stuffing-casserole_f0676x.webp
 coverAlt: Chicken and stuffing casserole in a baking dish with a golden crispy stuffing top
 categories:
   - Dinner
