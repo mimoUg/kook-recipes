@@ -2,7 +2,7 @@
 title: Pasta alla Norma
 description: >-
   Classic Sicilian pasta alla Norma with golden fried eggplant, rich tomato sauce, fresh basil and salty ricotta salata. Simple and full of flavor.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796809556/4-13-pasta-norma-cover_kqqfdb.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817197/19-cover2-pasta-alla-norma_qb3xvj.webp
 coverAlt: Pasta alla Norma with eggplant, tomato sauce, basil and grated ricotta salata in a bowl
 section: eggplant
 categories:
