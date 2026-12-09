@@ -28,14 +28,17 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the olive oil in a large skillet over medium heat. Cook the eggplant and onion for 12 to 15 minutes, stirring often, until the eggplant is very soft. Stir in the garlic for 1 minute, then let cool slightly.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815951/34-step-eggplant-meatballs-1_djtsbh.webp
   - title: '2'
     description: Mash the eggplant mixture with a fork or pulse briefly in a food processor. Mix in the breadcrumbs, parmesan, egg, parsley and salt until it holds together.
   - title: '3'
     description: Roll into 16 balls and chill for 15 minutes so they firm up.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815959/35-step-eggplant-meatballs-2_adryqk.webp
   - title: '4'
     description: Heat the marinara in the skillet, nestle in the meatballs, cover and simmer gently for 15 to 20 minutes, turning once, until heated through and set.
   - title: '5'
     description: Serve over spaghetti with extra parmesan and parsley.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815968/36-step-eggplant-meatballs-3_nsrt1w.webp
 faq: []
 ---
 Eggplant meatballs are soft, savory and surprisingly meaty, even though they are completely vegetarian. Cooking the eggplant down first is what gives them their rich flavor.
