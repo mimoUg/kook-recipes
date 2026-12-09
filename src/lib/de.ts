@@ -7,7 +7,7 @@ export type Rezept = CollectionEntry<'rezepte'>;
  * built, so nothing German is published, indexed or listed in the sitemap.
  * Set DE_PREVIEW=1 at build time to render the drafts locally for review.
  */
-export const DE_LIVE = false;
+export const DE_LIVE = true;
 export const DE_PREVIEW = process.env.DE_PREVIEW === '1';
 export const DE_ENABLED = DE_LIVE || DE_PREVIEW;
 
