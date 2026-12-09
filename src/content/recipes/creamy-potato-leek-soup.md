@@ -2,7 +2,7 @@
 title: Creamy Potato Leek Soup
 description: >-
   Silky creamy potato leek soup made with butter, tender leeks and Yukon gold potatoes. Simple French comfort food in 40 minutes.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796809590/8-17-potato-leek-cover_bmytn9.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817090/7-cover2-creamy-potato-leek-soup_hwdroo.webp
 coverAlt: Bowl of creamy potato leek soup topped with chives and black pepper
 section: soup
 categories:
