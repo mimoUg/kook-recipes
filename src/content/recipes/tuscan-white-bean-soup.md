@@ -29,14 +29,17 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oil in a large pot and cook the onion, carrots and celery for 6 minutes until soft.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816237/67-step-tuscan-white-bean-soup-1_ntbdqa.webp
   - title: '2'
     description: Add the garlic and rosemary and cook for 1 minute.
   - title: '3'
     description: Stir in the beans, broth and tomatoes. Bring to a boil, then simmer for 15 minutes.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816245/68-step-tuscan-white-bean-soup-2_tqnthk.webp
   - title: '4'
     description: Mash a few beans against the side of the pot to thicken the soup.
   - title: '5'
     description: Add the kale and cook for 5 minutes until tender. Finish with lemon juice and Parmesan.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816254/69-step-tuscan-white-bean-soup-3_onsdty.webp
 faq: []
 ---
 Tuscan white bean soup is rustic, hearty and ready in about 35 minutes. Creamy beans, garlic and rosemary make a simple pot of soup taste slow cooked.
