@@ -10,8 +10,8 @@ totalTime: 35 Min.
 servings: 4
 difficulty: Einfach
 popular: false
-published: false
-publishedDate: 2026-12-10
+published: true
+publishedDate: 2026-12-09
 ingredients:
   - 8 Hähnchenschenkel (Unterkeulen, ca. 1 kg)
   - 2 EL Rapsöl
