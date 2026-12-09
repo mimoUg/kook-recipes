@@ -2,7 +2,7 @@
 title: Easy Eggplant Caponata
 description: >-
   This easy eggplant caponata is a sweet and tangy Sicilian mix of eggplant, tomatoes, celery, olives and capers. Serve it on toasted bread, with pasta, or as a side.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796637234/8-caponata-cover_eo6nhf.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817125/11-cover2-eggplant-caponata_cj4f1j.webp
 coverAlt: Sicilian eggplant caponata with tomatoes, celery and olives in a bowl with bread
 section: eggplant
 categories:
