@@ -2,7 +2,7 @@
 title: Creamy Tortellini Soup
 description: >-
   This creamy tortellini soup is loaded with cheese tortellini, spinach and sun-dried tomatoes in a rich, velvety broth. An easy one-pot dinner ready in just 30 minutes.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796723365/9-9-tortellini-soup-cover_wxpgmv.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817098/8-cover2-creamy-tortellini-soup_tw6vjs.webp
 coverAlt: Creamy tortellini soup with spinach and sun-dried tomatoes in a white bowl
 section: soup
 categories:
