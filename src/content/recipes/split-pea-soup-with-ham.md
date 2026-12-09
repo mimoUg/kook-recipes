@@ -2,7 +2,7 @@
 title: Split Pea Soup with Ham
 description: >-
   This thick and hearty split pea soup with ham simmers dried peas with a meaty ham bone, carrots and celery until creamy. A cozy, budget-friendly soup that tastes even better the next day.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796723357/8-8-split-pea-cover_w0iefj.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817216/21-cover2-split-pea-soup-with-ham_irvzng.webp
 coverAlt: Thick split pea soup with ham in a white bowl with crusty bread
 section: soup
 categories:
