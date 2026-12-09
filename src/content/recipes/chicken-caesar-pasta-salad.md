@@ -24,12 +24,15 @@ ingredients:
 steps:
   - title: '1'
     description: Cook the pasta in salted water until al dente, then drain and rinse under cold water to cool.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815716/7-step-chicken-caesar-pasta-salad-1_uqz98o.webp
   - title: '2'
     description: In a large bowl, toss the pasta, chicken and romaine with the Caesar dressing and lemon juice.
   - title: '3'
     description: Add half the parmesan and half the croutons and toss again.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815725/8-step-chicken-caesar-pasta-salad-2_h6kx9d.webp
   - title: '4'
     description: Top with the remaining parmesan and croutons, finish with black pepper and serve cold.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815734/9-step-chicken-caesar-pasta-salad-3_tjyt6o.webp
 faq: []
 ---
 Chicken Caesar pasta salad takes everything you love about a Caesar salad and makes it a full meal. Leftover chicken keeps it quick, and it packs well for lunch the next day.
