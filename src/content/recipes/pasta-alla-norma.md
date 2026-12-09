@@ -26,14 +26,17 @@ ingredients:
 steps:
   - title: '1'
     description: Toss the eggplant with salt and let it sit for 15 minutes, then pat dry.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816132/55-step-pasta-alla-norma-1_eovahf.webp
   - title: '2'
     description: Heat half the oil in a large skillet and fry the eggplant in batches until deep golden. Set aside.
   - title: '3'
     description: In the same pan, cook the garlic and red pepper flakes in the remaining oil for 1 minute. Add the tomatoes and simmer for 15 minutes.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816142/56-step-pasta-alla-norma-2_x6rzxi.webp
   - title: '4'
     description: Cook the pasta until al dente and save a cup of the pasta water.
   - title: '5'
     description: Toss the pasta with the sauce, eggplant and basil, adding pasta water to loosen it. Top with ricotta salata and serve.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816151/57-step-pasta-alla-norma-3_z1amgh.webp
 faq: []
 ---
 Pasta alla Norma is a Sicilian classic built on three things, tender eggplant, a bright tomato sauce and salty cheese. It is simple, hearty and tastes like a trip to Catania.
