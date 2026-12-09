@@ -2,7 +2,7 @@
 title: Leftover Chicken Stuffed Bell Peppers
 description: >-
   These leftover chicken stuffed bell peppers pack shredded chicken, rice, black beans and melted cheese into tender baked peppers. An easy way to turn leftovers into a new dinner.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796637190/1-stuffed-peppers-cover_xbfqit.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817179/17-cover2-leftover-chicken-stuffed-bell-peppers_knmmqc.webp
 coverAlt: Baked stuffed bell peppers filled with chicken, rice and melted cheese
 categories:
   - Dinner
