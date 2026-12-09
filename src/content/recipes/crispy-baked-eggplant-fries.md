@@ -2,7 +2,7 @@
 title: Crispy Baked Eggplant Fries
 description: >-
   These crispy baked eggplant fries are coated in seasoned panko and baked until golden and crunchy. A healthier appetizer or snack with marinara for dipping, ready in 35 minutes.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796723312/5-5-eggplant-fries-cover_skgnr7.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817106/9-cover2-crispy-baked-eggplant-fries_apwmu9.webp
 coverAlt: Crispy baked eggplant fries on a white plate with a bowl of marinara sauce
 section: eggplant
 categories:
