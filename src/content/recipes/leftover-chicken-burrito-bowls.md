@@ -2,7 +2,7 @@
 title: Leftover Chicken Burrito Bowls
 description: >-
   These leftover chicken burrito bowls pile seasoned shredded chicken over rice with black beans, corn, avocado and salsa. A fast, fresh dinner ready in about 20 minutes.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796637219/6-burrito-bowls-cover_e8bqjl.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817171/16-cover2-leftover-chicken-burrito-bowls_fnqh9x.webp
 coverAlt: Burrito bowl with shredded chicken, rice, black beans, corn, avocado and salsa
 categories:
   - Dinner
