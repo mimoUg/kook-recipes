@@ -24,12 +24,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oven to 375°F. Lightly grease a small baking dish.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815691/4-step-buffalo-chicken-dip-1_lvy1rs.webp
   - title: '2'
     description: In a bowl, mix the cream cheese, buffalo sauce and ranch until smooth. Stir in the chicken and 1 cup of the cheddar.
   - title: '3'
     description: Spread into the baking dish, top with the remaining cheddar and bake for 18 to 20 minutes until hot and bubbly.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815700/5-step-buffalo-chicken-dip-2_jb7f9s.webp
   - title: '4'
     description: Sprinkle with blue cheese and green onions and serve warm with chips, celery or crackers.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815708/6-step-buffalo-chicken-dip-3_usknas.webp
 faq: []
 ---
 Buffalo chicken dip is the fastest way to turn leftover chicken into the first dish to disappear at any party. It is creamy, spicy and cheesy, and it comes together in one bowl.
