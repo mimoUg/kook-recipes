@@ -2,7 +2,7 @@
 title: Stuffed Eggplant Boats
 description: >-
   Cheesy stuffed eggplant boats filled with savory beef, tomato and mozzarella. A hearty low carb dinner that bakes in under an hour.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796809574/6-15-eggplant-boats-cover_fisrn1.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817225/22-cover2-stuffed-eggplant-boats_xxbarb.webp
 coverAlt: Stuffed eggplant boats with beef, tomato sauce and melted mozzarella on a baking sheet
 section: eggplant
 categories:
