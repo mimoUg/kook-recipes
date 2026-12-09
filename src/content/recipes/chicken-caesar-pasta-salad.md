@@ -2,7 +2,7 @@
 title: Chicken Caesar Pasta Salad
 description: >-
   This chicken Caesar pasta salad combines leftover chicken, rotini, crisp romaine, parmesan and creamy Caesar dressing. A quick, filling lunch or easy dinner in 25 minutes.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796723296/3-3-caesar-pasta-salad-cover_j7s7qa.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817055/3-cover2-chicken-caesar-pasta-salad_radxm6.webp
 coverAlt: Chicken Caesar pasta salad in a white bowl with rotini, grilled chicken, romaine and parmesan
 categories:
   - Lunch
