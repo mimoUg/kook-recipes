@@ -29,14 +29,17 @@ ingredients:
 steps:
   - title: '1'
     description: Salt the eggplant cubes and let them sit for 15 minutes, then pat dry. This keeps them from soaking up too much oil.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815899/28-step-easy-ratatouille-1_eoeuop.webp
   - title: '2'
     description: Heat half the olive oil in a large pot over medium-high heat. Brown the eggplant for 6 to 8 minutes, then set aside.
   - title: '3'
     description: Add the remaining oil and cook the onion and peppers for 5 minutes. Stir in the zucchini and garlic and cook 3 minutes more.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815908/29-step-easy-ratatouille-2_u8xdf3.webp
   - title: '4'
     description: Add the crushed tomatoes, thyme, oregano, salt and the browned eggplant. Simmer uncovered for 25 to 30 minutes, stirring now and then, until thick and tender.
   - title: '5'
     description: Taste for salt, top with fresh basil and serve warm or at room temperature.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815916/30-step-easy-ratatouille-3_vb2wpg.webp
 faq: []
 ---
 Ratatouille is the classic French way to turn a pile of summer vegetables into something greater than the sum of its parts. Eggplant is the star, soaking up the tomato and garlic as it simmers.
