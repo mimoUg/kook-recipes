@@ -10,8 +10,8 @@ totalTime: 45 Min.
 servings: 4
 difficulty: Einfach
 popular: false
-published: false
-publishedDate: 2026-12-10
+published: true
+publishedDate: 2026-12-09
 ingredients:
   - 800 g festkochende Kartoffeln
   - 1 bis 2 EL Olivenöl oder Rapsöl
