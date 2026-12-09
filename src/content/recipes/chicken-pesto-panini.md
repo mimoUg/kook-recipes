@@ -2,7 +2,7 @@
 title: Easy Chicken Pesto Panini
 description: >-
   This chicken pesto panini is crisp outside and melty inside, made with leftover chicken, basil pesto, mozzarella and tomato. Ready in 15 minutes.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796809548/3-12-pesto-panini-cover_vga4ur.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817080/6-cover2-chicken-pesto-panini_ylp5ye.webp
 coverAlt: Chicken pesto panini cut in half showing melted mozzarella, tomato and shredded chicken
 categories:
   - Lunch
