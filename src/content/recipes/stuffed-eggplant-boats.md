@@ -26,14 +26,17 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oven to 400°F. Scoop out the flesh of each eggplant half, leaving a 1/2 inch shell, and chop the flesh.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816211/64-step-stuffed-eggplant-boats-1_cjnqyd.webp
   - title: '2'
     description: Brush the shells with oil and bake for 15 minutes.
   - title: '3'
     description: Cook the beef and onion in a skillet until browned. Add the garlic, chopped eggplant, marinara and Italian seasoning and simmer for 8 minutes.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816220/65-step-stuffed-eggplant-boats-2_eqlw9n.webp
   - title: '4'
     description: Fill the shells with the mixture, top with mozzarella and bake for 15 to 20 minutes until golden and bubbly.
   - title: '5'
     description: Sprinkle with parsley and serve.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816229/66-step-stuffed-eggplant-boats-3_xh7ew2.webp
 faq: []
 ---
 Stuffed eggplant boats are a filling, low carb dinner. The shell turns soft and sweet while the cheesy meat sauce does all the work.
