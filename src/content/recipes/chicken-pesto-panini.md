@@ -23,12 +23,15 @@ ingredients:
 steps:
   - title: '1'
     description: Spread pesto on the inside of each slice of bread.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815795/16-step-chicken-pesto-panini-1_bkjwzm.webp
   - title: '2'
     description: Layer the chicken, mozzarella, tomato and spinach on two slices and close the sandwiches.
   - title: '3'
     description: Brush the outside of the bread with olive oil.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815804/17-step-chicken-pesto-panini-2_x8kzof.webp
   - title: '4'
     description: Cook in a panini press or a skillet over medium heat for 3 to 4 minutes per side, pressing down, until golden and the cheese has melted.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815812/18-step-chicken-pesto-panini-3_auy12n.webp
 faq: []
 ---
 A chicken pesto panini is the best lunch you can make from leftover chicken. The pesto adds fresh basil flavor and the mozzarella melts into every layer.
