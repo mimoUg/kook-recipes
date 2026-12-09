@@ -2,7 +2,7 @@
 title: Tuscan White Bean Soup
 description: >-
   Cozy Tuscan white bean soup with garlic, rosemary, tender kale and creamy cannellini beans. A healthy one pot soup ready in 35 minutes.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796809582/7-16-white-bean-cover_rntvcc.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817233/23-cover2-tuscan-white-bean-soup_sklxiy.webp
 coverAlt: Bowl of Tuscan white bean soup with kale, cannellini beans and crusty bread
 section: soup
 categories:
