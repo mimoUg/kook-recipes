@@ -2,7 +2,7 @@
 title: Garlic Parmesan Roasted Eggplant
 description: >-
   This garlic parmesan roasted eggplant has crispy golden edges, a tender middle and a savory cheese crust. An easy side dish or vegetarian main made with simple ingredients.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796637227/7-garlic-eggplant-cover_kywqgz.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817145/13-cover2-garlic-parmesan-roasted-eggplant_tyxu6i.webp
 coverAlt: Garlic parmesan roasted eggplant slices on a baking sheet with parsley
 section: eggplant
 categories:
