@@ -10,8 +10,8 @@ totalTime: 25 Min.
 servings: 4
 difficulty: Einfach
 popular: false
-published: false
-publishedDate: 2026-12-10
+published: true
+publishedDate: 2026-12-09
 ingredients:
   - 4 Hähnchenbrustfilets (je 150 bis 180 g)
   - 1 EL Olivenöl
