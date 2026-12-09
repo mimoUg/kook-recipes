@@ -26,12 +26,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oven to 425°F and line two sheet pans with parchment. Mix the oil, garlic, salt and pepper and brush it on both sides of the eggplant rounds.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815975/37-step-garlic-parmesan-roasted-eggplant-1_hzfozw.webp
   - title: '2'
     description: In a bowl, stir together the Parmesan, panko and Italian seasoning. Press one side of each eggplant round into the mixture and lay it crumb side up on the pans.
   - title: '3'
     description: Roast for 20 to 25 minutes, until the eggplant is tender and the tops are golden and crisp.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815985/38-step-garlic-parmesan-roasted-eggplant-2_ixjnx2.webp
   - title: '4'
     description: Sprinkle with parsley and serve hot, with lemon wedges or marinara for dipping.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815993/39-step-garlic-parmesan-roasted-eggplant-3_mcmdex.webp
 faq: []
 ---
 This garlic parmesan roasted eggplant is the easiest way to get crispy, flavorful eggplant without frying. The panko and cheese brown in the oven while the slices turn creamy inside.
