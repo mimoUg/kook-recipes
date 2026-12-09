@@ -28,12 +28,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oven to 425°F. Toss the squash, onion and garlic with the oil, salt and pepper on a large sheet pan.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816160/58-step-roasted-butternut-squash-soup-1_mpmgqd.webp
   - title: '2'
     description: Roast for 35 to 40 minutes, stirring once, until the squash is tender and browned at the edges.
   - title: '3'
     description: Move everything to a large pot with the broth and simmer for 10 minutes. Blend until completely smooth with an immersion blender or in batches in a blender.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816169/59-step-roasted-butternut-squash-soup-2_mxmcqu.webp
   - title: '4'
     description: Stir in the cream and nutmeg, heat through and taste for salt. Serve topped with pumpkin seeds and sage.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816178/60-step-roasted-butternut-squash-soup-3_lmlwnt.webp
 faq: []
 ---
 This roasted butternut squash soup is smooth and rich without much effort. The oven does the hard work, and a splash of cream turns the blended squash into a comforting bowl for cold nights.
