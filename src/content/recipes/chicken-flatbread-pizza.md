@@ -2,7 +2,7 @@
 title: Easy Chicken Flatbread Pizza
 description: >-
   Crispy chicken flatbread pizza with melted mozzarella, tomato sauce and leftover chicken. A fast weeknight dinner that is ready in 20 minutes.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796809540/2-11-flatbread-cover_vywdzh.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817063/4-cover2-chicken-flatbread-pizza_lrgqx9.webp
 coverAlt: Chicken flatbread pizza with melted mozzarella and fresh basil on a wooden board
 categories:
   - Dinner
