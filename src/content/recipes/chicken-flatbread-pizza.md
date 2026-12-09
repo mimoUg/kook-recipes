@@ -24,12 +24,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oven to 425°F. Place the flatbreads on two baking sheets and brush the edges with olive oil.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815742/10-step-chicken-flatbread-pizza-1_vl7e4g.webp
   - title: '2'
     description: Spread the pizza sauce over each flatbread and top with chicken, onion and bell pepper.
   - title: '3'
     description: Cover with mozzarella and bake for 8 to 10 minutes until the cheese is bubbly and the edges are golden.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815752/11-step-chicken-flatbread-pizza-2_hcloga.webp
   - title: '4'
     description: Top with fresh basil and red pepper flakes, then slice and serve.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796815760/12-step-chicken-flatbread-pizza-3_ogykry.webp
 faq: []
 ---
 Chicken flatbread pizza gives leftover chicken a second life as a crispy, cheesy dinner. It bakes in minutes and every person can pick their own toppings.
