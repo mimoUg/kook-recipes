@@ -2,7 +2,7 @@
 title: Hearty Beef Barley Soup
 description: >-
   Hearty beef barley soup with tender beef, chewy barley and vegetables in a rich savory broth. A classic cold weather soup the whole family loves.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796809598/9-18-beef-barley-cover_agv9ho.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817039/1-cover2-beef-barley-soup_rhqq6b.webp
 coverAlt: Bowl of beef barley soup with carrots, celery and tender beef chunks
 section: soup
 categories:
