@@ -2,7 +2,7 @@
 title: Eggplant Meatballs in Tomato Sauce
 description: >-
   These tender eggplant meatballs are a hearty vegetarian twist on the classic, simmered in rich tomato sauce. Serve them over spaghetti or in a sub with melted cheese.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796723341/6-6-eggplant-meatballs-cover_mbezhj.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817136/12-cover2-eggplant-meatballs_nbxekj.webp
 coverAlt: Eggplant meatballs in tomato sauce in a skillet with basil and parmesan
 section: eggplant
 categories:
