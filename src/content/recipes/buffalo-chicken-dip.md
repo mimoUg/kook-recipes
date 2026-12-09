@@ -2,7 +2,7 @@
 title: Easy Buffalo Chicken Dip
 description: >-
   This easy buffalo chicken dip is hot, creamy and cheesy, made with leftover chicken and ready in about 30 minutes. The perfect game day dip with chips, celery or crackers.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796723278/1-1-buffalo-dip-cover_zu9icu.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817046/2-cover2-buffalo-chicken-dip_zli8ro.webp
 coverAlt: Buffalo chicken dip in a baking dish with melted cheese, tortilla chips and celery sticks
 categories:
   - Appetizer
