@@ -26,12 +26,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oven to 375°F. Stand the peppers upright in a baking dish, trimming the bottoms slightly if they tip.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816080/49-step-leftover-chicken-stuffed-bell-peppers-1_tkjsaa.webp
   - title: '2'
     description: In a large bowl, mix the chicken, rice, beans, salsa, cumin, chili powder, salt and 1 cup of the cheese.
   - title: '3'
     description: Spoon the filling into the peppers and press it in gently. Pour 1/4 cup of water into the bottom of the dish and cover with foil.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816088/50-step-leftover-chicken-stuffed-bell-peppers-2_mo8d3i.webp
   - title: '4'
     description: Bake for 30 minutes, uncover, top with the remaining cheese and bake 10 minutes more until the peppers are tender and the cheese is bubbly. Sprinkle with cilantro and serve.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816097/51-step-leftover-chicken-stuffed-bell-peppers-3_pnaxfk.webp
 faq: []
 ---
 These leftover chicken stuffed bell peppers are a simple way to use up cooked chicken and rice. The peppers turn soft and sweet in the oven, and the cheesy Tex-Mex filling does the rest.
