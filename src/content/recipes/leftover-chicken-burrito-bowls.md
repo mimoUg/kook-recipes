@@ -29,12 +29,15 @@ ingredients:
 steps:
   - title: '1'
     description: Warm the oil in a skillet over medium heat. Add the chicken, chili powder, cumin, garlic powder and salt and stir for 4 to 5 minutes until hot and lightly browned.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816056/46-step-leftover-chicken-burrito-bowls-1_szxseu.webp
   - title: '2'
     description: Warm the black beans and corn in a small pot or in the microwave.
   - title: '3'
     description: Divide the rice between four bowls and top with the chicken, beans, corn, avocado and salsa.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816065/47-step-leftover-chicken-burrito-bowls-2_luojgg.webp
   - title: '4'
     description: Squeeze lime over each bowl, add cilantro and serve right away.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816072/48-step-leftover-chicken-burrito-bowls-3_qtjf9x.webp
 faq: []
 ---
 These leftover chicken burrito bowls come together in 20 minutes and use mostly pantry staples. Seasoning the chicken in a hot pan brings back flavor and a little crisp, so it does not taste like leftovers.
