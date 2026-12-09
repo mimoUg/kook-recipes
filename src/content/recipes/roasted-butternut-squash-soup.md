@@ -2,7 +2,7 @@
 title: Roasted Butternut Squash Soup
 description: >-
   This roasted butternut squash soup is velvety, lightly sweet and full of cozy fall flavor. Roasting the squash and onion first gives it a deep taste with very little work.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796637243/9-squash-soup-cover_orimun.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817206/20-cover2-roasted-butternut-squash-soup_mnwasv.webp
 coverAlt: Bowl of roasted butternut squash soup with a cream swirl and pumpkin seeds
 section: soup
 categories:
