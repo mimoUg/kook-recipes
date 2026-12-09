@@ -25,12 +25,15 @@ ingredients:
 steps:
   - title: '1'
     description: Heat the oven to 375°F and grease a 9x13-inch baking dish. Toss the stuffing mix with the hot water and half the melted butter, then set aside.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816029/43-step-leftover-chicken-and-stuffing-casserole-1_owfbky.webp
   - title: '2'
     description: Stir the cream of chicken soup, sour cream, peas and carrots, garlic powder, salt and pepper together, then fold in the chicken. Spread into the baking dish.
   - title: '3'
     description: Sprinkle the stuffing evenly over the top and drizzle with the remaining butter.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816038/44-step-leftover-chicken-and-stuffing-casserole-2_uux8p1.webp
   - title: '4'
     description: Bake for 25 to 30 minutes until the filling is bubbly and the stuffing is golden and crisp. Rest for 5 minutes before serving.
+    image: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796816047/45-step-leftover-chicken-and-stuffing-casserole-3_zowisa.webp
 faq: []
 ---
 This chicken and stuffing casserole tastes like a holiday dinner with almost none of the work. Leftover chicken, a box of stuffing mix and a creamy sauce bake into pure comfort food.
