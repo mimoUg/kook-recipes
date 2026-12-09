@@ -2,7 +2,7 @@
 title: Miso Glazed Eggplant
 description: >-
   Tender broiled eggplant with a sweet and salty miso glaze that caramelizes in the oven. An easy Japanese style eggplant dish ready in 30 minutes.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796809564/5-14-miso-eggplant-cover_ryt50p.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817188/18-cover2-miso-glazed-eggplant_dcas9c.webp
 coverAlt: Miso glazed eggplant halves with caramelized glaze, sesame seeds and green onions
 section: eggplant
 categories:
