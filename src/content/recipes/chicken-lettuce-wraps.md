@@ -2,7 +2,7 @@
 title: Easy Chicken Lettuce Wraps
 description: >-
   These easy chicken lettuce wraps turn leftover chicken into a fresh, savory dinner in 20 minutes with a garlic ginger soy sauce and crunchy vegetables.
-coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796809532/1-10-lettuce-wraps-cover_nk86us.webp
+coverImage: https://res.cloudinary.com/dbjxr1kdv/image/upload/q_auto,w_1600/v1796817071/5-cover2-chicken-lettuce-wraps_jb5iuy.webp
 coverAlt: Chicken lettuce wraps filled with shredded chicken, carrots and green onions on a plate
 categories:
   - Dinner
